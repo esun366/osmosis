@@ -1,0 +1,372 @@
+{
+  "art": [
+    {
+      "id": "girl-with-a-pearl-earring",
+      "title": "Girl with a Pearl Earring",
+      "creator": "Johannes Vermeer",
+      "year": "c. 1665",
+      "period": "Dutch Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/800px-1665_Girl_with_a_Pearl_Earring.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+    },
+    {
+      "id": "the-starry-night",
+      "title": "The Starry Night",
+      "creator": "Vincent van Gogh",
+      "year": "1889",
+      "period": "Post-Impressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/800px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Starry_Night"
+    },
+    {
+      "id": "the-great-wave",
+      "title": "The Great Wave off Kanagawa",
+      "creator": "Katsushika Hokusai",
+      "year": "c. 1831",
+      "period": "Edo-period ukiyo-e",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/800px-Tsunami_by_hokusai_19th_century.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+    },
+    {
+      "id": "las-meninas",
+      "title": "Las Meninas",
+      "creator": "Diego Velázquez",
+      "year": "1656",
+      "period": "Spanish Baroque",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/800px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Las_Meninas"
+    },
+    {
+      "id": "the-birth-of-venus",
+      "title": "The Birth of Venus",
+      "creator": "Sandro Botticelli",
+      "year": "c. 1486",
+      "period": "Italian Renaissance",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/800px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+    },
+    {
+      "id": "liberty-leading-the-people",
+      "title": "Liberty Leading the People",
+      "creator": "Eugène Delacroix",
+      "year": "1830",
+      "period": "French Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/800px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+    },
+    {
+      "id": "the-kiss",
+      "title": "The Kiss",
+      "creator": "Gustav Klimt",
+      "year": "1908",
+      "period": "Vienna Secession",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/800px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)"
+    },
+    {
+      "id": "the-night-watch",
+      "title": "The Night Watch",
+      "creator": "Rembrandt van Rijn",
+      "year": "1642",
+      "period": "Dutch Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/800px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Night_Watch"
+    }
+  ],
+  "music": [
+    {
+      "id": "beethoven-symphony-7-allegretto",
+      "title": "Symphony No. 7, II. Allegretto",
+      "creator": "Ludwig van Beethoven",
+      "year": "1812",
+      "period": "Late Classical / early Romantic",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg/800px-Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Symphony_No._7_(Beethoven)"
+    },
+    {
+      "id": "bach-cello-suite-1-prelude",
+      "title": "Cello Suite No. 1, Prelude",
+      "creator": "Johann Sebastian Bach",
+      "year": "c. 1720",
+      "period": "Baroque",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/800px-Johann_Sebastian_Bach.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Cello_Suites_(Bach)"
+    },
+    {
+      "id": "vivaldi-winter",
+      "title": "The Four Seasons, \"Winter\"",
+      "creator": "Antonio Vivaldi",
+      "year": "1725",
+      "period": "Baroque",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Vivaldi.jpg/800px-Vivaldi.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+    },
+    {
+      "id": "chopin-nocturne-op9-no2",
+      "title": "Nocturne in E-flat major, Op. 9 No. 2",
+      "creator": "Frédéric Chopin",
+      "year": "1832",
+      "period": "Romantic",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Frederic_Chopin_photo.jpeg/800px-Frederic_Chopin_photo.jpeg",
+      "wiki": "https://en.wikipedia.org/wiki/Nocturnes,_Op._9_(Chopin)"
+    },
+    {
+      "id": "mozart-lacrimosa",
+      "title": "Requiem in D minor, \"Lacrimosa\"",
+      "creator": "Wolfgang Amadeus Mozart",
+      "year": "1791",
+      "period": "Classical",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg/800px-The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Requiem_(Mozart)"
+    },
+    {
+      "id": "debussy-clair-de-lune",
+      "title": "Clair de lune",
+      "creator": "Claude Debussy",
+      "year": "1905",
+      "period": "Impressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Claude_Debussy_by_Atelier_Nadar.jpg/800px-Claude_Debussy_by_Atelier_Nadar.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Suite_bergamasque"
+    },
+    {
+      "id": "tchaikovsky-swan-lake",
+      "title": "Swan Lake, Scene (Swan Theme)",
+      "creator": "Pyotr Ilyich Tchaikovsky",
+      "year": "1876",
+      "period": "Romantic",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg/800px-Tchaikovsky_by_Reutlinger_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Swan_Lake"
+    },
+    {
+      "id": "dvorak-new-world-largo",
+      "title": "Symphony No. 9 \"From the New World\", II. Largo",
+      "creator": "Antonín Dvořák",
+      "year": "1893",
+      "period": "Romantic",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Dvorak.jpg/800px-Dvorak.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k)"
+    }
+  ],
+  "movie": [
+    {
+      "id": "metropolis",
+      "title": "Metropolis",
+      "creator": "Fritz Lang",
+      "year": "1927",
+      "period": "German Expressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/9/97/Metropolis_%28German_three-sheet_poster%29.jpg/800px-Metropolis_%28German_three-sheet_poster%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+    },
+    {
+      "id": "modern-times",
+      "title": "Modern Times",
+      "creator": "Charlie Chaplin",
+      "year": "1936",
+      "period": "Silent-era comedy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Modern_Times_poster.jpg/800px-Modern_Times_poster.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Modern_Times_(film)"
+    },
+    {
+      "id": "casablanca",
+      "title": "Casablanca",
+      "creator": "Michael Curtiz",
+      "year": "1942",
+      "period": "Hollywood Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/CasablancaPoster-Gold.jpg/800px-CasablancaPoster-Gold.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Casablanca_(film)"
+    },
+    {
+      "id": "citizen-kane",
+      "title": "Citizen Kane",
+      "creator": "Orson Welles",
+      "year": "1941",
+      "period": "Hollywood Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg/800px-Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Citizen_Kane"
+    },
+    {
+      "id": "the-general",
+      "title": "The General",
+      "creator": "Buster Keaton & Clyde Bruckman",
+      "year": "1926",
+      "period": "Silent era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/800px-The_General_%281926%29_-_Movie_Poster_2.png",
+      "wiki": "https://en.wikipedia.org/wiki/The_General_(1926_film)"
+    },
+    {
+      "id": "nosferatu",
+      "title": "Nosferatu",
+      "creator": "F. W. Murnau",
+      "year": "1922",
+      "period": "German Expressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg/800px-Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Nosferatu"
+    },
+    {
+      "id": "seven-samurai",
+      "title": "Seven Samurai",
+      "creator": "Akira Kurosawa",
+      "year": "1954",
+      "period": "Japanese Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c8/Seven_Samurai_Poster.png",
+      "wiki": "https://en.wikipedia.org/wiki/Seven_Samurai"
+    },
+    {
+      "id": "the-wizard-of-oz",
+      "title": "The Wizard of Oz",
+      "creator": "Victor Fleming",
+      "year": "1939",
+      "period": "Hollywood Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wizard_of_oz_movie_poster.jpg/800px-Wizard_of_oz_movie_poster.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)"
+    }
+  ],
+  "novel": [
+    {
+      "id": "pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "creator": "Jane Austen",
+      "year": "1813",
+      "period": "Regency England",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/PrideAndPrejudiceTitlePage.jpg/800px-PrideAndPrejudiceTitlePage.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+    },
+    {
+      "id": "moby-dick",
+      "title": "Moby-Dick",
+      "creator": "Herman Melville",
+      "year": "1851",
+      "period": "American Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Moby-Dick_FE_title_page.jpg/800px-Moby-Dick_FE_title_page.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Moby-Dick"
+    },
+    {
+      "id": "crime-and-punishment",
+      "title": "Crime and Punishment",
+      "creator": "Fyodor Dostoevsky",
+      "year": "1866",
+      "period": "Russian realism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/4b/Crimeandpunishmentcover.png",
+      "wiki": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+    },
+    {
+      "id": "frankenstein",
+      "title": "Frankenstein; or, The Modern Prometheus",
+      "creator": "Mary Shelley",
+      "year": "1818",
+      "period": "Gothic Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Christie%27s_auction_scan_of_Frankenstein_1818.jpg/800px-Christie%27s_auction_scan_of_Frankenstein_1818.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Frankenstein"
+    },
+    {
+      "id": "don-quixote",
+      "title": "Don Quixote",
+      "creator": "Miguel de Cervantes",
+      "year": "1605",
+      "period": "Spanish Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Title_page_first_edition_Don_Quijote.jpg/800px-Title_page_first_edition_Don_Quijote.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Don_Quixote"
+    },
+    {
+      "id": "jane-eyre",
+      "title": "Jane Eyre",
+      "creator": "Charlotte Brontë",
+      "year": "1847",
+      "period": "Victorian",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Jane_Eyre_title_page.jpg/800px-Jane_Eyre_title_page.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Jane_Eyre"
+    },
+    {
+      "id": "the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "creator": "Oscar Wilde",
+      "year": "1890",
+      "period": "Aestheticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Lippincott_doriangray.jpg/800px-Lippincott_doriangray.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray"
+    },
+    {
+      "id": "great-expectations",
+      "title": "Great Expectations",
+      "creator": "Charles Dickens",
+      "year": "1861",
+      "period": "Victorian",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Greatexpectations_vol1.jpg/800px-Greatexpectations_vol1.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Great_Expectations"
+    }
+  ],
+  "poem": [
+    {
+      "id": "ozymandias",
+      "title": "Ozymandias",
+      "creator": "Percy Bysshe Shelley",
+      "year": "1818",
+      "period": "English Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Percy_Bysshe_Shelley_by_Alfred_Clint.jpg/800px-Percy_Bysshe_Shelley_by_Alfred_Clint.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Ozymandias"
+    },
+    {
+      "id": "the-road-not-taken",
+      "title": "The Road Not Taken",
+      "creator": "Robert Frost",
+      "year": "1915",
+      "period": "American modern",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Robert_Frost_NYWTS_4.jpg/800px-Robert_Frost_NYWTS_4.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Road_Not_Taken"
+    },
+    {
+      "id": "sonnet-18",
+      "title": "Sonnet 18 (\"Shall I compare thee to a summer's day?\")",
+      "creator": "William Shakespeare",
+      "year": "1609",
+      "period": "Elizabethan",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/800px-William_Shakespeare_by_John_Taylor%2C_edited.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Sonnet_18"
+    },
+    {
+      "id": "the-raven",
+      "title": "The Raven",
+      "creator": "Edgar Allan Poe",
+      "year": "1845",
+      "period": "American Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg/800px-Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Raven"
+    },
+    {
+      "id": "ode-on-a-grecian-urn",
+      "title": "Ode on a Grecian Urn",
+      "creator": "John Keats",
+      "year": "1819",
+      "period": "English Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/John_Keats_by_William_Hilton_circa_1822_02.jpg/800px-John_Keats_by_William_Hilton_circa_1822_02.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Ode_on_a_Grecian_Urn"
+    },
+    {
+      "id": "hope-is-the-thing-with-feathers",
+      "title": "\"Hope\" is the thing with feathers",
+      "creator": "Emily Dickinson",
+      "year": "c. 1861",
+      "period": "American lyric",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Black-white_photograph_of_Emily_Dickinson2.png/800px-Black-white_photograph_of_Emily_Dickinson2.png",
+      "wiki": "https://en.wikipedia.org/wiki/%22Hope%22_is_the_thing_with_feathers"
+    },
+    {
+      "id": "the-tyger",
+      "title": "The Tyger",
+      "creator": "William Blake",
+      "year": "1794",
+      "period": "English Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/William_Blake_by_Thomas_Phillips.jpg/800px-William_Blake_by_Thomas_Phillips.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Tyger"
+    },
+    {
+      "id": "daffodils",
+      "title": "I Wandered Lonely as a Cloud",
+      "creator": "William Wordsworth",
+      "year": "1807",
+      "period": "English Romanticism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg/800px-Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/I_Wandered_Lonely_as_a_Cloud"
+    }
+  ]
+}
