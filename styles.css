@@ -109,6 +109,98 @@ body {
   font-size: 16px;
 }
 
+.hero-cta {
+  display: inline-block;
+  margin-top: 34px;
+  padding: 13px 30px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  transition: filter 0.15s ease;
+}
+
+.hero-cta:hover { filter: brightness(1.1); }
+
+/* ---------- channels (landing) ---------- */
+
+.channels {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+.channels h2 {
+  font-family: var(--serif);
+  font-size: 32px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.channel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.channel-card {
+  display: block;
+  padding: 26px 24px 28px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: var(--bg-raised);
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.channel-card h3 {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.channel-status {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.is-live .channel-status { background: var(--accent); color: var(--bg); }
+.is-soon .channel-status { border: 1px solid var(--rule); color: var(--ink-faint); }
+
+.channel-tagline {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--accent);
+  margin-top: 2px;
+}
+
+.channel-desc {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin-top: 10px;
+}
+
+a.channel-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.is-soon {
+  opacity: 0.72;
+}
+
 .edition-bar {
   display: flex;
   align-items: center;

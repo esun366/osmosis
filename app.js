@@ -1,14 +1,8 @@
-/* Classical — daily edition front-end */
-
-const CATEGORY_LABELS = {
-  art: "Classical Art",
-  music: "Classical Music",
-  movie: "Classic Film",
-  novel: "Classic Novel",
-  poem: "Classical Poem",
-};
+/* Osmosis — channel edition reader */
 
 const state = {
+  channel: null,   // channel config from data/channels.json
+  labels: {},      // category key -> display label
   days: [],        // available edition dates, ascending
   dayIndex: -1,    // index into days of the edition being shown
   edition: null,   // loaded day data
@@ -16,14 +10,29 @@ const state = {
 
 /* ---------- data loading ---------- */
 
+async function loadChannel() {
+  const requested = new URLSearchParams(location.search).get("c") || "classical";
+  const res = await fetch("data/channels.json", { cache: "no-cache" });
+  const { channels } = await res.json();
+  const channel = channels.find((ch) => ch.id === requested && ch.status === "live");
+  if (!channel) throw new Error(`Unknown or unavailable channel: ${requested}`);
+  state.channel = channel;
+  state.labels = Object.fromEntries((channel.categories || []).map((c) => [c.key, c.label]));
+
+  document.title = `Osmosis — ${channel.name}`;
+  document.getElementById("channel-name").textContent = `${channel.name} · a daily collection`;
+  document.getElementById("channel-title").innerHTML = channel.hero?.title || channel.name;
+  document.getElementById("channel-sub").textContent = channel.hero?.sub || channel.description || "";
+}
+
 async function loadIndex() {
-  const res = await fetch("data/index.json", { cache: "no-cache" });
+  const res = await fetch(`data/${state.channel.id}/index.json`, { cache: "no-cache" });
   const idx = await res.json();
   state.days = idx.days.slice().sort();
 }
 
 async function loadDay(date) {
-  const res = await fetch(`data/days/${date}.json`, { cache: "no-cache" });
+  const res = await fetch(`data/${state.channel.id}/days/${date}.json`, { cache: "no-cache" });
   if (!res.ok) throw new Error(`No edition for ${date}`);
   return res.json();
 }
@@ -60,7 +69,8 @@ function renderEdition() {
   stopAudio();
 
   document.getElementById("edition-date").textContent = formatDate(edition.date);
-  document.getElementById("edition-read").textContent = `${readingMinutes(edition)} min read · 5 works`;
+  document.getElementById("edition-read").textContent =
+    `${readingMinutes(edition)} min read · ${edition.items.length} pieces`;
   document.getElementById("prev-day").disabled = state.dayIndex <= 0;
   document.getElementById("next-day").disabled = state.dayIndex >= state.days.length - 1;
   document.getElementById("listen-all").hidden = !("speechSynthesis" in window);
@@ -80,7 +90,7 @@ function renderEdition() {
       <div class="piece-head">
         <div class="piece-kicker">
           <span class="piece-number">${String(i + 1).padStart(2, "0")}</span>
-          <span class="piece-category">${CATEGORY_LABELS[item.category] || item.category}</span>
+          <span class="piece-category">${state.labels[item.category] || item.category}</span>
         </div>
         <span class="piece-period">${escapeHtml(item.period || "")}</span>
       </div>
@@ -119,6 +129,7 @@ async function showDay(index) {
   state.dayIndex = index;
   state.edition = await loadDay(state.days[index]);
   const url = new URL(location);
+  url.searchParams.set("c", state.channel.id);
   url.searchParams.set("date", state.days[index]);
   history.replaceState(null, "", url);
   renderEdition();
@@ -138,7 +149,11 @@ function buildQueue() {
   const q = [];
   state.edition.items.forEach((item, i) => {
     const label = `${item.title} — ${item.creator}`;
-    q.push({ piece: i, label, text: `${CATEGORY_LABELS[item.category]}. ${item.title}, by ${item.creator}, ${item.year}.` });
+    q.push({
+      piece: i,
+      label,
+      text: `${state.labels[item.category] || item.category}. ${item.title}, by ${item.creator}, ${item.year}.`,
+    });
     if (item.excerpt) q.push({ piece: i, label, text: item.excerpt });
     item.essay.split(/\n\n+/).forEach((p) => q.push({ piece: i, label, text: p }));
   });
@@ -230,32 +245,9 @@ function updateAudioUi() {
   }
 }
 
-/* ---------- newsletter (prototype stub) ---------- */
-
-function initNewsletter() {
-  const form = document.getElementById("newsletter-form");
-  const note = document.getElementById("newsletter-note");
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const email = document.getElementById("newsletter-email").value.trim();
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-      note.textContent = "Please enter a valid email address.";
-      return;
-    }
-    // Prototype: store locally. Swap for a real provider (Buttondown, etc.) later.
-    const subs = JSON.parse(localStorage.getItem("classical-subscribers") || "[]");
-    if (!subs.includes(email)) subs.push(email);
-    localStorage.setItem("classical-subscribers", JSON.stringify(subs));
-    form.reset();
-    note.textContent = "You're on the list. (Prototype: delivery isn't wired up yet.)";
-  });
-}
-
 /* ---------- init ---------- */
 
 async function init() {
-  initNewsletter();
-
   document.getElementById("prev-day").addEventListener("click", () => {
     if (state.dayIndex > 0) showDay(state.dayIndex - 1);
   });
@@ -267,11 +259,12 @@ async function init() {
   document.getElementById("audio-stop").addEventListener("click", stopAudio);
 
   try {
+    await loadChannel();
     await loadIndex();
     await showDay(pickInitialDay());
   } catch (err) {
     document.getElementById("loading").textContent =
-      "Couldn't load the edition. If you opened this file directly, serve it instead: python3 -m http.server";
+      "Couldn't load this edition. If you opened this file directly, serve it instead: python3 -m http.server";
     console.error(err);
     return;
   }

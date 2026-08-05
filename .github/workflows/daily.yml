@@ -19,11 +19,13 @@ jobs:
         with:
           node-version: 22
 
-      - name: Generate today's edition
+      - name: Generate today's editions
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: node scripts/generate.mjs
+        # one line per live channel; add new channels here as they launch
+        run: |
+          node scripts/generate.mjs classical
 
       - name: Commit and push
         run: |

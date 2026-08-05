@@ -1,16 +1,17 @@
 /*
- * Daily edition generator.
+ * Osmosis — daily edition generator.
  *
- * Picks one work per category from data/catalog.json (deterministic daily
+ * Picks one work per category from a channel's catalog (deterministic daily
  * rotation) and asks a free-tier LLM (Google Gemini) to write a short
- * "why it matters" essay for each. Writes data/days/YYYY-MM-DD.json and
- * updates data/index.json.
+ * "why it matters" essay for each. Writes data/<channel>/days/YYYY-MM-DD.json
+ * and updates data/<channel>/index.json.
  *
  * Usage:
- *   GEMINI_API_KEY=... node scripts/generate.mjs [YYYY-MM-DD]
+ *   GEMINI_API_KEY=... node scripts/generate.mjs [channel] [YYYY-MM-DD]
  *
- * Locally you can put GEMINI_API_KEY in a .env file (gitignored).
- * In CI it comes from the repo's Actions secrets.
+ * Defaults: channel "classical", today's date. Locally you can put
+ * GEMINI_API_KEY in a .env file (gitignored); in CI it comes from the
+ * repo's Actions secrets.
  */
 
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
@@ -31,23 +32,23 @@ if (existsSync(envPath)) {
 const API_KEY = process.env.GEMINI_API_KEY;
 const MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
 
-const CATEGORY_PROMPT_NAMES = {
-  art: "painting",
-  music: "piece of classical music",
-  movie: "classic film",
-  novel: "classic novel",
-  poem: "classical poem",
-};
-
-const date = process.argv[2] || new Date().toISOString().slice(0, 10);
+const channelId = process.argv[2] || "classical";
+const date = process.argv[3] || new Date().toISOString().slice(0, 10);
 if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) {
   console.error(`Invalid date: ${date}`);
   process.exit(1);
 }
 
-const dayPath = join(ROOT, "data", "days", `${date}.json`);
+const { channels } = JSON.parse(readFileSync(join(ROOT, "data", "channels.json"), "utf8"));
+const channel = channels.find((ch) => ch.id === channelId);
+if (!channel || !channel.categories) {
+  console.error(`Unknown channel or channel has no categories: ${channelId}`);
+  process.exit(1);
+}
+
+const dayPath = join(ROOT, "data", channelId, "days", `${date}.json`);
 if (existsSync(dayPath)) {
-  console.log(`Edition for ${date} already exists — nothing to do.`);
+  console.log(`[${channelId}] edition for ${date} already exists — nothing to do.`);
   process.exit(0);
 }
 
@@ -56,23 +57,22 @@ if (!API_KEY) {
   process.exit(1);
 }
 
-const catalog = JSON.parse(readFileSync(join(ROOT, "data", "catalog.json"), "utf8"));
+const catalog = JSON.parse(readFileSync(join(ROOT, "data", channelId, "catalog.json"), "utf8"));
 
 // Deterministic daily rotation: each category cycles through its pool with a
-// different offset, so the same date always yields the same combination and
-// no work repeats within a cycle.
+// different offset (from channels.json), so the same date always yields the
+// same combination and no work repeats within a cycle.
 const dayNumber = Math.floor(Date.parse(date + "T00:00:00Z") / 86400000);
-const OFFSETS = { art: 0, music: 3, movie: 5, novel: 1, poem: 6 };
 
-function pickWork(category) {
-  const pool = catalog[category];
-  return pool[(dayNumber + (OFFSETS[category] || 0)) % pool.length];
+function pickWork(cat) {
+  const pool = catalog[cat.key];
+  return pool[(dayNumber + (cat.offset || 0)) % pool.length];
 }
 
-async function generateEssay(category, work) {
-  const prompt = `You write for "Classical", a daily digest that teaches one canonical work from each art form in about a minute of reading.
+async function generateEssay(cat, work) {
+  const prompt = `You write for "Osmosis: ${channel.name}", a daily digest built on the idea that five focused minutes a day is enough to genuinely learn a subject. Each piece teaches one canonical work in about a minute of reading.
 
-Write an essay about the ${CATEGORY_PROMPT_NAMES[category]} "${work.title}" (${work.creator}, ${work.year}).
+Write an essay about the ${cat.noun} "${work.title}" (${work.creator}, ${work.year}).
 
 Requirements:
 - 230 to 290 words, in 2–3 paragraphs separated by blank lines.
@@ -121,22 +121,20 @@ async function withRetry(fn, tries = 3) {
   throw lastErr;
 }
 
-const categories = ["art", "music", "movie", "novel", "poem"];
 const items = [];
-
-for (const category of categories) {
-  const work = pickWork(category);
-  console.log(`[${category}] ${work.title} — generating essay…`);
-  const essay = await withRetry(() => generateEssay(category, work));
-  items.push({ category, ...work, essay });
+for (const cat of channel.categories) {
+  const work = pickWork(cat);
+  console.log(`[${channelId}/${cat.key}] ${work.title} — generating essay…`);
+  const essay = await withRetry(() => generateEssay(cat, work));
+  items.push({ category: cat.key, ...work, essay });
 }
 
 writeFileSync(dayPath, JSON.stringify({ date, items }, null, 2) + "\n");
 
-const indexPath = join(ROOT, "data", "index.json");
+const indexPath = join(ROOT, "data", channelId, "index.json");
 const index = JSON.parse(readFileSync(indexPath, "utf8"));
 if (!index.days.includes(date)) index.days.push(date);
 index.days.sort();
 writeFileSync(indexPath, JSON.stringify(index, null, 2) + "\n");
 
-console.log(`Wrote data/days/${date}.json`);
+console.log(`Wrote data/${channelId}/days/${date}.json`);

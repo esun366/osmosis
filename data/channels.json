@@ -1,0 +1,43 @@
+{
+  "channels": [
+    {
+      "id": "classical",
+      "name": "Classical",
+      "status": "live",
+      "tagline": "The canon, five works at a time",
+      "description": "One painting, one piece of music, one film, one novel, one poem — and why each one mattered enough to survive.",
+      "hero": {
+        "title": "Five works.<br>Five minutes.<br>Every day.",
+        "sub": "One painting, one piece of music, one film, one novel, one poem — and why each one mattered enough to survive."
+      },
+      "categories": [
+        { "key": "art", "label": "Classical Art", "noun": "painting", "offset": 0 },
+        { "key": "music", "label": "Classical Music", "noun": "piece of classical music", "offset": 3 },
+        { "key": "movie", "label": "Classic Film", "noun": "classic film", "offset": 5 },
+        { "key": "novel", "label": "Classic Novel", "noun": "classic novel", "offset": 1 },
+        { "key": "poem", "label": "Classical Poem", "noun": "classical poem", "offset": 6 }
+      ]
+    },
+    {
+      "id": "modern",
+      "name": "Modern",
+      "status": "soon",
+      "tagline": "The new canon, decoded",
+      "description": "Older generations struggle to read newer art just as much as the reverse. Street art, sampling, video games, internet culture — the same five-minute treatment."
+    },
+    {
+      "id": "tech",
+      "name": "Tech",
+      "status": "soon",
+      "tagline": "What actually mattered this week",
+      "description": "One idea, one breakthrough, one company, one paper, one tool — signal only, no hype cycle."
+    },
+    {
+      "id": "language",
+      "name": "Language",
+      "status": "soon",
+      "tagline": "A language, absorbed daily",
+      "description": "A phrase, a pattern, a piece of culture — five minutes a day toward actually understanding another language."
+    }
+  ]
+}

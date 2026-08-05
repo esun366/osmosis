@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osmosis — daily edition</title>
+  <meta name="description" content="A five-minute daily edition on something worth knowing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128167;</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="./">osmosis</a>
+      <nav class="site-nav">
+        <a href="./#channels">Channels</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="./#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="today">
+      <p class="hero-eyebrow" id="channel-name">&nbsp;</p>
+      <h1 class="hero-title" id="channel-title">&nbsp;</h1>
+      <p class="hero-sub" id="channel-sub"></p>
+      <div class="edition-bar">
+        <button class="day-nav" id="prev-day" title="Previous edition" aria-label="Previous edition">&larr;</button>
+        <div class="edition-meta">
+          <span class="edition-date" id="edition-date">&nbsp;</span>
+          <span class="edition-read" id="edition-read"></span>
+        </div>
+        <button class="day-nav" id="next-day" title="Next edition" aria-label="Next edition">&rarr;</button>
+      </div>
+      <button class="listen-all" id="listen-all" hidden>
+        <span class="listen-icon" aria-hidden="true">&#9654;</span>
+        <span id="listen-all-label">Listen to today's edition</span>
+      </button>
+    </section>
+
+    <section class="edition" id="edition">
+      <p class="loading" id="loading">Preparing today's edition&hellip;</p>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <h2>The morning edition, in your inbox</h2>
+      <p>Get all five works delivered each morning. Read it with your coffee; listen to it on your commute.</p>
+      <form id="newsletter-form" novalidate>
+        <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" required autocomplete="email">
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-note" id="newsletter-note"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Osmosis &mdash; five minutes a day, against the noise. Images via Wikimedia Commons.</p>
+  </footer>
+
+  <div class="audio-bar" id="audio-bar" hidden>
+    <button id="audio-toggle" aria-label="Play or pause">&#10074;&#10074;</button>
+    <div class="audio-info">
+      <span id="audio-now">Now playing</span>
+      <span id="audio-progress"></span>
+    </div>
+    <button id="audio-stop" aria-label="Stop">&#9632;</button>
+  </div>
+
+  <script src="newsletter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
