@@ -96,8 +96,10 @@ body::after {
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 /* ---------- page-to-page slides (cross-document view transitions) ----------
-   The old page drifts off left as the new one pushes in from the right,
-   like advancing a slide. Unsupported browsers simply navigate. */
+   Slides follow the masthead order: navigating to a tab further right pushes
+   in from the right; going back left pushes in from the left. The direction
+   is stamped on <html data-slide> pre-paint (see the inline head script).
+   Unsupported browsers simply navigate. */
 
 @media (prefers-reduced-motion: no-preference) {
   @view-transition { navigation: auto; }
@@ -113,6 +115,13 @@ body::after {
 ::view-transition-new(root) {
   animation: var(--vt-duration) var(--vt-ease) both vt-page-in;
 }
+html[data-slide="back"]::view-transition-old(root) {
+  animation: var(--vt-duration) var(--vt-ease) both vt-page-out-back,
+             var(--vt-duration) var(--vt-ease) both vt-fade-out;
+}
+html[data-slide="back"]::view-transition-new(root) {
+  animation: var(--vt-duration) var(--vt-ease) both vt-page-in-back;
+}
 ::view-transition-image-pair(root) { isolation: auto; }
 ::view-transition-old(root),
 ::view-transition-new(root) { mix-blend-mode: normal; }
@@ -120,6 +129,8 @@ body::after {
 @keyframes vt-page-out { to { transform: translateX(-22%); } }
 @keyframes vt-fade-out { to { opacity: 0; } }
 @keyframes vt-page-in  { from { transform: translateX(100%); } }
+@keyframes vt-page-out-back { to { transform: translateX(22%); } }
+@keyframes vt-page-in-back  { from { transform: translateX(-100%); } }
 
 /* the masthead stays put while the page slides beneath it */
 .site-header { view-transition-name: masthead; }
@@ -381,15 +392,6 @@ main a:not(.hero-cta):not(.text-cta):not(.channel-row):not(.edition-link):not(.w
   max-width: 720px;
   margin: 0 auto;
   padding: 26px 24px 64px;
-}
-
-.channels-sub {
-  text-align: center;
-  font-family: var(--serif-text);
-  font-style: italic;
-  font-size: 0.95rem;
-  color: var(--accent);
-  margin-top: 10px;
 }
 
 .channel-grid { margin-top: 30px; border-bottom: 1px solid var(--rule); }

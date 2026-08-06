@@ -17,7 +17,7 @@ Each **channel** is a daily edition: a handful of pieces, each explained in abou
 
 ## How it works
 
-- **Static site** — no build step, hosted on GitHub Pages. `index.html` is both the landing page and the edition reader: it opens straight onto today's Classical edition, and `?c=<id>` switches channels (the channel list, newsletter, and about live further down the same page). `archive.html?c=<id>` lists past editions and the full collection with category / era / region filters; `identify.html` is Identify mode; `channel.html` survives only as a redirect for old links.
+- **Static site** — no build step, hosted on GitHub Pages. `index.html` is both the landing page and the edition reader: it opens straight onto today's Classical edition, and `?c=<id>` switches channels. Every masthead carries the same five tabs — Today, Channels (`channels.html`), Archive (`archive.html?c=<id>`, with category / era / region filters), Newsletter (`newsletter.html`), About (`about.html`). `identify.html` is Identify mode (currently unlinked); `channel.html` survives only as a redirect for old links.
 - **Channel registry** (`data/channels.json`) — each channel declares its name, copy, and categories. Launching a channel = registry entry + a catalog + a workflow line. No new code.
 - **Curated catalogs** (`data/<channel>/catalog.json`) — a pool of works per category. Classical works also carry `region` and `era` fields (these power the archive filters), and poems carry public-domain `excerpt`s that flow into editions automatically.
 - **Daily generator** (`scripts/generate.mjs`) — picks one work per category (deterministic rotation, no repeats within a cycle) and asks Google Gemini's free tier to write the essays. Output lands in `data/<channel>/days/YYYY-MM-DD.json`.

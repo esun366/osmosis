@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Osmosis — channels</title>
+  <meta name="description" content="The Osmosis channels: Classical, Modern, Tech, Language. One five-minute edition each, published daily.">
+  <meta name="theme-color" content="#ece4d2">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if (localStorage.getItem("osmosis-theme") === "dark") document.documentElement.dataset.theme = "dark";
+    var s = sessionStorage.getItem("osmosis-slide");
+    if (s) { document.documentElement.dataset.slide = s; sessionStorage.removeItem("osmosis-slide"); }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23201c16'/><text x='32' y='47' font-family='Georgia,serif' font-size='44' text-anchor='middle' fill='%23f6f2e9'>O</text></svg>">
+  <link rel="apple-touch-icon" href="icon.svg">
+</head>
+<body class="page-channels">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="./">Osmosis</a>
+      <nav class="site-nav">
+        <a href="./">Today</a>
+        <a href="channels.html">Channels</a>
+        <a href="archive.html" id="nav-archive">Archive</a>
+        <a href="newsletter.html">Newsletter</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <p class="hero-eyebrow">Pick a lens</p>
+      <h1 class="hero-title">The Channels</h1>
+      <p class="hero-sub">Published daily</p>
+    </section>
+
+    <section class="channels">
+      <div class="channel-grid" id="channel-grid">
+        <p class="loading">Loading channels&hellip;</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="ornament" aria-hidden="true">&#10086;</div>
+    <p>Osmosis &mdash; five minutes a day, against the noise.<br>Set in Cormorant Garamond &amp; Newsreader &middot; Images via Wikimedia Commons &middot; MMXXVI</p>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

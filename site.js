@@ -29,17 +29,12 @@
       .then((r) => r.json())
       .then(({ channels }) => {
         grid.innerHTML = "";
-        const current = new URLSearchParams(location.search).get("c") || "classical";
         channels.forEach((ch, i) => {
           const live = ch.status === "live";
           const el = document.createElement(live ? "a" : "div");
           el.className = `channel-row ${live ? "is-live" : "is-soon"}`;
           if (live) el.href = `./?c=${ch.id}`;
-          const status = !live
-            ? '<span class="channel-status">Arriving soon</span>'
-            : ch.id === current
-              ? '<span class="channel-status">Reading now</span>'
-              : "";
+          const status = live ? "" : '<span class="channel-status">Arriving soon</span>';
           el.innerHTML = `
             <span class="channel-no">${toRoman(i + 1)}.</span>
             <div class="channel-main">
@@ -56,6 +51,25 @@
         grid.innerHTML = `<p class="loading">Couldn&rsquo;t load channels. If you opened this file directly, serve it instead: <code>python3 -m http.server</code></p>`;
       });
   }
+
+  // ---------- page-slide direction ----------
+  // Cross-document transitions slide toward the page you're going to:
+  // rightward tabs slide in from the right, leftward tabs from the left.
+  // The direction is decided here on the outgoing page (pageswap) and read
+  // pre-paint by the inline <head> script on the incoming page.
+  const NAV_ORDER = {
+    "": 0, "index.html": 0, "channel.html": 0,
+    "channels.html": 1, "archive.html": 2, "newsletter.html": 3, "about.html": 4,
+  };
+  const navIndex = (url) => {
+    try { return NAV_ORDER[new URL(url, location.href).pathname.split("/").pop()] ?? 0; }
+    catch { return 0; }
+  };
+  window.addEventListener("pageswap", (e) => {
+    if (!e.viewTransition || !e.activation?.entry?.url) return;
+    const dir = navIndex(e.activation.entry.url) < navIndex(location.href) ? "back" : "forward";
+    try { sessionStorage.setItem("osmosis-slide", dir); } catch { /* private mode */ }
+  });
 
   // ---------- theme toggle ----------
   // Default is the single paper theme; a corner button switches to dark.

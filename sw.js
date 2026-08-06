@@ -2,11 +2,12 @@
  * loads, data network-first so editions stay fresh, offline fallback to the
  * last cached edition. */
 
-const VERSION = "osmosis-v5";
+const VERSION = "osmosis-v6";
 const SHELL = [
   "./",
   "index.html",
   "channel.html",
+  "channels.html",
   "archive.html",
   "about.html",
   "newsletter.html",
