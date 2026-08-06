@@ -2,11 +2,11 @@
    one accent used like a second letterpress pass. */
 
 :root {
-  --paper: #f7f3ea;
-  --paper-raised: #fdfbf5;
-  --ink: #1f1b15;
-  --ink-soft: #5a5243;
-  --ink-faint: #857b6a;
+  --paper: #ece4d2;
+  --paper-raised: #f5f0e2;
+  --ink: #241e15;
+  --ink-soft: #564e3d;
+  --ink-faint: #7f7563;
   --accent: #7c2f1d;
   --rule: color-mix(in srgb, var(--ink) 20%, transparent);
   --rule-strong: color-mix(in srgb, var(--ink) 62%, transparent);
@@ -16,25 +16,9 @@
   --leading: 1.55;
   --vt-duration: 340ms;
   --vt-ease: cubic-bezier(0.4, 0, 0.2, 1);
-  --art-opacity: 0.35;
+  --art-opacity: 0.42;
   --art-filter: saturate(0.95);
-  color-scheme: light dark;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #171410;
-    --paper-raised: #1e1a14;
-    --ink: #e8e1d3;
-    --ink-soft: #b3aa97;
-    --ink-faint: #877d6c;
-    --accent: #d08a66;
-    --rule: color-mix(in srgb, var(--ink) 16%, transparent);
-    --rule-strong: color-mix(in srgb, var(--ink) 55%, transparent);
-    --art-opacity: 0.34;
-    --art-filter: brightness(0.72) saturate(0.85);
-  }
-  img { filter: brightness(0.88) contrast(1.02); }
+  color-scheme: light;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -87,10 +71,6 @@ body::after {
   opacity: 0.05;
   mix-blend-mode: multiply;
   pointer-events: none;
-}
-
-@media (prefers-color-scheme: dark) {
-  body::after { mix-blend-mode: screen; opacity: 0.035; }
 }
 
 ::selection { background: color-mix(in srgb, var(--accent) 22%, transparent); }

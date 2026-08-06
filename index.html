@@ -8,8 +8,7 @@
   <meta property="og:title" content="Osmosis">
   <meta property="og:description" content="Five minutes a day, against the noise. One short daily edition on something genuinely worth knowing.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#171410" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ece4d2">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,10 +22,11 @@
     <div class="header-inner">
       <a class="wordmark" href="./">Osmosis</a>
       <nav class="site-nav">
-        <a href="#channels">Channels</a>
-        <a href="#" id="nav-archive" hidden>Archive</a>
-        <a href="#newsletter">Newsletter</a>
-        <a href="#about">About</a>
+        <a href="./">Today</a>
+        <a href="./#channels">Channels</a>
+        <a href="archive.html" id="nav-archive">Archive</a>
+        <a href="newsletter.html">Newsletter</a>
+        <a href="about.html">About</a>
       </nav>
     </div>
   </header>
@@ -68,21 +68,6 @@
       </div>
     </section>
 
-    <section class="newsletter" id="newsletter">
-      <h2 class="section-title">The morning edition, in your inbox</h2>
-      <p>Get the daily edition delivered each morning. Read it with your coffee; listen to it on your commute.</p>
-      <form id="newsletter-form" novalidate>
-        <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" required autocomplete="email">
-        <button type="submit">Subscribe</button>
-      </form>
-      <p class="newsletter-note" id="newsletter-note"></p>
-    </section>
-
-    <section class="about" id="about">
-      <h2 class="section-title">About</h2>
-      <p>There is more noise than ever and less signal. Everyone knows the feeling of surfacing from an hour of scrolling with nothing to show for it. <strong>Osmosis</strong> is built on a simple bet: five focused minutes a day, every day, is enough to genuinely learn something &mdash; a canon, a craft, a language &mdash; almost without noticing. Absorption over effort.</p>
-      <p>Each channel is a daily edition: a handful of pieces, each explained in about a minute, readable over coffee or listenable on a walk. Browse each channel&rsquo;s archive to catch up on what you missed.</p>
-    </section>
   </main>
 
   <footer class="site-footer">
@@ -100,7 +85,6 @@
   </div>
 
   <script src="site.js"></script>
-  <script src="newsletter.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

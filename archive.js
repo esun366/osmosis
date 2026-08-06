@@ -10,7 +10,6 @@
     filters: document.getElementById("filters"),
     grid: document.getElementById("collection-grid"),
     count: document.getElementById("collection-count"),
-    navEdition: document.getElementById("nav-edition"),
   };
 
   let channel, catalog, days;
@@ -30,7 +29,6 @@
 
   document.title = `Osmosis — ${channel.name} archive`;
   el.channel.textContent = `${channel.name} · archive`;
-  el.navEdition.href = `./?c=${channel.id}`;
 
   const labels = Object.fromEntries((channel.categories || []).map((c) => [c.key, c.label]));
 
