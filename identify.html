@@ -20,8 +20,8 @@
     <div class="header-inner">
       <a class="wordmark" href="./">Osmosis</a>
       <nav class="site-nav">
+        <a href="./">Today</a>
         <a href="./#channels">Channels</a>
-        <a href="channel.html?c=classical">Today</a>
         <a href="./#about">About</a>
       </nav>
     </div>
@@ -50,24 +50,23 @@
       <div class="identify-tools" id="identify-tools" hidden>
         <p class="key-status">Gemini key saved on this device. <button class="text-button" id="key-change">Change</button></p>
 
-        <div class="mode-tabs" role="tablist">
-          <button class="mode-tab mode-on" id="tab-see" role="tab" aria-selected="true">&#128444;&#xFE0E; See</button>
-          <button class="mode-tab" id="tab-hear" role="tab" aria-selected="false">&#9834; Hear</button>
-        </div>
+        <div class="identify-modes">
+          <div class="mode-panel" id="panel-see">
+            <h2 class="mode-title">&#128444;&#xFE0E; See something?</h2>
+            <p class="mode-hint">Photograph a painting, sculpture, building, or artifact.</p>
+            <label class="big-action" for="photo-input">&#128247;&#xFE0E; Take or choose a photo</label>
+            <input type="file" id="photo-input" accept="image/*" capture="environment" hidden>
+            <figure class="identify-preview" id="photo-preview" hidden><img id="photo-img" alt="Your photo"></figure>
+            <button class="hero-cta" id="photo-go" hidden>Identify this</button>
+          </div>
 
-        <div class="mode-panel" id="panel-see">
-          <p class="mode-hint">Photograph a painting, sculpture, building, or artifact.</p>
-          <label class="big-action" for="photo-input">&#128247;&#xFE0E; Take or choose a photo</label>
-          <input type="file" id="photo-input" accept="image/*" capture="environment" hidden>
-          <figure class="identify-preview" id="photo-preview" hidden><img id="photo-img" alt="Your photo"></figure>
-          <button class="hero-cta" id="photo-go" hidden>Identify this</button>
-        </div>
-
-        <div class="mode-panel" id="panel-hear" hidden>
-          <p class="mode-hint">Record ten seconds of the music playing around you. Works best on distinctive passages; this is the experimental half of Identify.</p>
-          <button class="big-action" id="record-btn">&#9679; Listen</button>
-          <p class="record-status" id="record-status"></p>
-          <button class="hero-cta" id="audio-go" hidden>Identify this</button>
+          <div class="mode-panel" id="panel-hear">
+            <h2 class="mode-title">&#9834; Hear something?</h2>
+            <p class="mode-hint">Record ten seconds of the music playing around you. Works best on distinctive passages.</p>
+            <button class="big-action" id="record-btn">&#9679; Listen</button>
+            <p class="record-status" id="record-status"></p>
+            <button class="hero-cta" id="audio-go" hidden>Identify this</button>
+          </div>
         </div>
 
         <p class="identify-status" id="identify-status" hidden></p>

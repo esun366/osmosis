@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- A generated impressionist pond in the spirit of Monet's water lilies:
+       layered green-blue washes, drifting lily pads, a few blossom dabs.
+       Painterly edges come from turbulence-displaced, blurred shapes. -->
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9c4b6"/>
+      <stop offset="0.35" stop-color="#6f9aa0"/>
+      <stop offset="0.7" stop-color="#48727f"/>
+      <stop offset="1" stop-color="#3a5d72"/>
+    </linearGradient>
+    <!-- broad, soft washes: heavy blur + large displacement -->
+    <filter id="wash" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008 0.02" numOctaves="3" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="110"/>
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <!-- dabs and pads: rougher edge, light blur -->
+    <filter id="paint" x="-40%" y="-40%" width="180%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.02 0.045" numOctaves="3" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="55"/>
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#water)"/>
+
+  <!-- reflected sky and foliage: broad horizontal washes -->
+  <g filter="url(#wash)">
+    <ellipse cx="420" cy="150" rx="520" ry="90" fill="#c6d4c4" opacity="0.5"/>
+    <ellipse cx="1250" cy="110" rx="480" ry="80" fill="#b9cbc0" opacity="0.45"/>
+    <ellipse cx="820" cy="330" rx="700" ry="110" fill="#7d92ad" opacity="0.4"/>
+    <ellipse cx="300" cy="520" rx="560" ry="130" fill="#3f6b52" opacity="0.5"/>
+    <ellipse cx="1350" cy="480" rx="520" ry="120" fill="#35606b" opacity="0.55"/>
+    <ellipse cx="700" cy="720" rx="760" ry="150" fill="#2f5a55" opacity="0.5"/>
+    <ellipse cx="1200" cy="900" rx="640" ry="140" fill="#274a5c" opacity="0.6"/>
+    <ellipse cx="250" cy="920" rx="420" ry="110" fill="#33564d" opacity="0.5"/>
+  </g>
+
+  <!-- willow reflections: tall dark verticals at the margins -->
+  <g filter="url(#wash)" opacity="0.45">
+    <ellipse cx="90" cy="420" rx="70" ry="380" fill="#2f4f44"/>
+    <ellipse cx="220" cy="640" rx="50" ry="300" fill="#375a4b"/>
+    <ellipse cx="1520" cy="380" rx="80" ry="420" fill="#2c4c4a"/>
+    <ellipse cx="1400" cy="700" rx="55" ry="280" fill="#345548"/>
+  </g>
+
+  <!-- light on the water: thin pale strokes -->
+  <g filter="url(#paint)" opacity="0.35">
+    <ellipse cx="650" cy="260" rx="180" ry="10" fill="#d7e0d5"/>
+    <ellipse cx="1050" cy="420" rx="150" ry="8" fill="#cfdcd2"/>
+    <ellipse cx="400" cy="640" rx="200" ry="9" fill="#c2d3c8"/>
+    <ellipse cx="1250" cy="760" rx="170" ry="8" fill="#b9cec6"/>
+  </g>
+
+  <!-- lily pads: three drifting rafts -->
+  <g filter="url(#paint)">
+    <g opacity="0.85">
+      <ellipse cx="360" cy="230" rx="58" ry="16" fill="#5c8153"/>
+      <ellipse cx="470" cy="265" rx="44" ry="13" fill="#6f9463"/>
+      <ellipse cx="290" cy="290" rx="50" ry="14" fill="#48663f"/>
+      <ellipse cx="540" cy="215" rx="36" ry="11" fill="#557a4e"/>
+      <ellipse cx="415" cy="315" rx="40" ry="12" fill="#61855a"/>
+    </g>
+    <g opacity="0.85">
+      <ellipse cx="1090" cy="560" rx="62" ry="17" fill="#527549"/>
+      <ellipse cx="1210" cy="600" rx="48" ry="14" fill="#6a8f5f"/>
+      <ellipse cx="1000" cy="620" rx="52" ry="15" fill="#446040"/>
+      <ellipse cx="1160" cy="520" rx="38" ry="11" fill="#5d8154"/>
+      <ellipse cx="1290" cy="555" rx="34" ry="10" fill="#4f7048"/>
+    </g>
+    <g opacity="0.85">
+      <ellipse cx="520" cy="840" rx="60" ry="17" fill="#4c6f46"/>
+      <ellipse cx="640" cy="880" rx="46" ry="13" fill="#5f8457"/>
+      <ellipse cx="430" cy="895" rx="50" ry="14" fill="#3f5c3c"/>
+      <ellipse cx="700" cy="820" rx="36" ry="11" fill="#567a4f"/>
+    </g>
+  </g>
+
+  <!-- blossoms: sparse pink and cream dabs on the rafts -->
+  <g filter="url(#paint)" opacity="0.9">
+    <ellipse cx="430" cy="248" rx="16" ry="10" fill="#dbb7bd"/>
+    <ellipse cx="438" cy="242" rx="8" ry="5" fill="#f0e2da"/>
+    <ellipse cx="1130" cy="585" rx="17" ry="11" fill="#c98d9b"/>
+    <ellipse cx="1138" cy="578" rx="8" ry="5" fill="#ecd9d2"/>
+    <ellipse cx="580" cy="862" rx="14" ry="9" fill="#d4a8b1"/>
+    <ellipse cx="587" cy="856" rx="7" ry="4" fill="#eedfd6"/>
+  </g>
+</svg>

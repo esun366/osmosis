@@ -41,21 +41,6 @@
 
   refreshKeyUi();
 
-  /* ---------- tabs ---------- */
-
-  const tabs = { see: el("tab-see"), hear: el("tab-hear") };
-  const panels = { see: el("panel-see"), hear: el("panel-hear") };
-
-  function switchTab(which) {
-    for (const k of Object.keys(tabs)) {
-      tabs[k].classList.toggle("mode-on", k === which);
-      tabs[k].setAttribute("aria-selected", String(k === which));
-      panels[k].hidden = k !== which;
-    }
-  }
-  tabs.see.addEventListener("click", () => switchTab("see"));
-  tabs.hear.addEventListener("click", () => switchTab("hear"));
-
   /* ---------- photo mode ---------- */
 
   let photoData = null; // { mime, base64 }
@@ -177,7 +162,7 @@
 
   const PHOTO_PROMPT = `You are the Identify feature of Osmosis, a daily digest that explains canonical works in about a minute of reading. Identify the artwork in this photo — a painting, sculpture, building, print, or artifact. Ignore glare, frames, museum walls, and people.
 
-If you recognize it: set identified=true, fill title/creator/year/period, and write "essay": 150–220 words in 2 paragraphs separated by a blank line — what it is, what makes it distinctive, why it mattered, one concrete memorable detail. Vivid and specific, for a curious general reader; no clichés like "masterpiece"; only facts you are confident about. Set wiki_url to the canonical English Wikipedia article if you are sure of it, else "".
+If you recognize it: set identified=true, fill title/creator/year/period, and write "essay": 150–220 words in 2 paragraphs separated by a blank line — first, what the work is and what is actually going on in it; second, what the artist was trying to do and what to take away from it. Plain and direct, for a curious general reader; no poetic flourishes, no clichés like "masterpiece"; only facts you are confident about. Set wiki_url to the canonical English Wikipedia article if you are sure of it, else "".
 
 If you cannot identify the exact work: identified=false, and use the essay to say what you CAN tell — style, likely era, school, subject — and what a curious viewer should look for.
 
@@ -185,7 +170,7 @@ ${RESPONSE_SHAPE}`;
 
   const AUDIO_PROMPT = `You are the Identify feature of Osmosis, a daily digest that explains canonical works in about a minute of reading. This is a short phone recording of music playing nearby — expect room noise. Try to identify the piece (classical or otherwise).
 
-If you recognize it (or have a strong candidate): identified=true, confidence honestly set, title/creator/year/period filled, and "essay": 150–220 words in 2 paragraphs separated by a blank line on why the piece matters, with one concrete detail. Set wiki_url to the canonical English Wikipedia article if sure, else "".
+If you recognize it (or have a strong candidate): identified=true, confidence honestly set, title/creator/year/period filled, and "essay": 150–220 words in 2 paragraphs separated by a blank line — first, what the piece is and what is happening in the music; second, what the composer or artist was going for and what to listen for next time. Plain and direct; no poetic flourishes. Set wiki_url to the canonical English Wikipedia article if sure, else "".
 
 If not: identified=false, and use the essay to describe what you hear — instrumentation, likely era and style — and name 2–3 plausible candidates.
 

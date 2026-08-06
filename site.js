@@ -29,11 +29,17 @@
       .then((r) => r.json())
       .then(({ channels }) => {
         grid.innerHTML = "";
+        const current = new URLSearchParams(location.search).get("c") || "classical";
         channels.forEach((ch, i) => {
           const live = ch.status === "live";
           const el = document.createElement(live ? "a" : "div");
           el.className = `channel-row ${live ? "is-live" : "is-soon"}`;
-          if (live) el.href = `channel.html?c=${ch.id}`;
+          if (live) el.href = `./?c=${ch.id}`;
+          const status = !live
+            ? '<span class="channel-status">Arriving soon</span>'
+            : ch.id === current
+              ? '<span class="channel-status">Reading now</span>'
+              : "";
           el.innerHTML = `
             <span class="channel-no">${toRoman(i + 1)}.</span>
             <div class="channel-main">
@@ -41,7 +47,7 @@
               <p class="channel-tagline">${ch.tagline}</p>
               <p class="channel-desc">${ch.description}</p>
             </div>
-            <span class="channel-status">${live ? "Published daily" : "Arriving soon"}</span>
+            ${status}
           `;
           grid.appendChild(el);
         });

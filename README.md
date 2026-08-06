@@ -17,7 +17,7 @@ Each **channel** is a daily edition: a handful of pieces, each explained in abou
 
 ## How it works
 
-- **Static site** — no build step, hosted on GitHub Pages. `index.html` is the landing page; `channel.html?c=<id>` is the generic edition reader; `archive.html?c=<id>` lists past editions and the full collection with category / era / region filters; `identify.html` is Identify mode.
+- **Static site** — no build step, hosted on GitHub Pages. `index.html` is both the landing page and the edition reader: it opens straight onto today's Classical edition, and `?c=<id>` switches channels (the channel list, newsletter, and about live further down the same page). `archive.html?c=<id>` lists past editions and the full collection with category / era / region filters; `identify.html` is Identify mode; `channel.html` survives only as a redirect for old links.
 - **Channel registry** (`data/channels.json`) — each channel declares its name, copy, and categories. Launching a channel = registry entry + a catalog + a workflow line. No new code.
 - **Curated catalogs** (`data/<channel>/catalog.json`) — a pool of works per category. Classical works also carry `region` and `era` fields (these power the archive filters), and poems carry public-domain `excerpt`s that flow into editions automatically.
 - **Daily generator** (`scripts/generate.mjs`) — picks one work per category (deterministic rotation, no repeats within a cycle) and asks Google Gemini's free tier to write the essays. Output lands in `data/<channel>/days/YYYY-MM-DD.json`.
@@ -33,7 +33,7 @@ The look is a deliberate editorial broadsheet, informed by a research pass on wh
 
 - Typography: Cormorant Garamond for display, **Newsreader** for text (book-style indented paragraphs, drop caps, tombstone ❦ at each edition's end), Libre Franklin only for tiny UI labels.
 - A newspaper nameplate masthead with a double rule; datelines like *Vol. I, No. 2*.
-- J.M.W. Turner's *The Fighting Temeraire* (public domain, Wikimedia) sits under the page at low opacity, with a paper-grain overlay.
+- A generated impressionist pond (`background.svg`, after Monet's water lilies — green-blue washes, lily pads, turbulence-displaced painterly edges) sits fixed under the page at low opacity, with a paper-grain overlay; the page scrolls over still water.
 - Page-to-page navigation and prev/next edition paging use the **View Transitions API** for slide transitions (cross-document `@view-transition` + same-document `startViewTransition`), degrading to instant navigation in unsupporting browsers and respecting `prefers-reduced-motion`.
 
 ## Running locally

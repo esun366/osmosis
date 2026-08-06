@@ -74,11 +74,15 @@ async function generateEssay(cat, work) {
 
 Write an essay about the ${cat.noun} "${work.title}" (${work.creator}, ${work.year}).
 
-Requirements:
-- 230 to 290 words, in 2–3 paragraphs separated by blank lines.
-- Explain what the work is, what makes it distinctive, and why it mattered — its influence, context, and one or two memorable concrete details or anecdotes.
-- Written for a curious general reader with no background. No jargon without explanation.
-- Engaging, vivid, specific. No clichés like "masterpiece" or "stood the test of time". Do not use bullet points, headings, or markdown.
+Structure — exactly three paragraphs separated by blank lines, 230 to 290 words total:
+1. What it is and what is actually going on in it. Describe the work concretely: the subject, what you see, hear, or read, how it is put together, the details a first-time viewer or reader would notice.
+2. What ${work.creator} was trying to do. The goal or problem behind the work, the specific choices and techniques used to get there, and the context they were working in.
+3. What to take away. What knowing this work gives you right now: how to recognize it, what to notice the next time you meet it or its influence, why it is still worth your five minutes.
+
+Style:
+- Plain, direct, and concrete, for a curious general reader with no background. No jargon without explanation.
+- Explain rather than perform: no poetic or "artsy" flourishes, no dramatic scene-setting, no rhetorical questions.
+- No clichés like "masterpiece" or "stood the test of time". Do not use bullet points, headings, numbering, or markdown.
 - Only include facts you are confident are true.
 
 Return only the essay text.`;

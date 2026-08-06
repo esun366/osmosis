@@ -30,7 +30,7 @@
 
   document.title = `Osmosis — ${channel.name} archive`;
   el.channel.textContent = `${channel.name} · archive`;
-  el.navEdition.href = `channel.html?c=${channel.id}`;
+  el.navEdition.href = `./?c=${channel.id}`;
 
   const labels = Object.fromEntries((channel.categories || []).map((c) => [c.key, c.label]));
 
@@ -50,7 +50,7 @@
     .map((d, i) => {
       const n = published.length - i;
       return `<li>
-        <a class="edition-link" href="channel.html?c=${channel.id}&date=${d}">
+        <a class="edition-link" href="./?c=${channel.id}&date=${d}">
           <span class="edition-no">No. ${n}</span>
           <span class="edition-when">${formatDate(d)}</span>
         </a>
