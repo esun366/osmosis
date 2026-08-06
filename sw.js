@@ -2,7 +2,7 @@
  * loads, data network-first so editions stay fresh, offline fallback to the
  * last cached edition. */
 
-const VERSION = "osmosis-v4";
+const VERSION = "osmosis-v5";
 const SHELL = [
   "./",
   "index.html",
@@ -52,17 +52,14 @@ self.addEventListener("fetch", (e) => {
     return;
   }
 
-  // shell: cache-first, refresh in the background
+  // shell: network-first so edits show up immediately; cache is the offline fallback
   e.respondWith(
-    caches.match(e.request, { ignoreSearch: true }).then((cached) => {
-      const fresh = fetch(e.request)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(VERSION).then((c) => c.put(e.request, copy));
-          return res;
-        })
-        .catch(() => cached);
-      return cached || fresh;
-    })
+    fetch(e.request)
+      .then((res) => {
+        const copy = res.clone();
+        caches.open(VERSION).then((c) => c.put(e.request, copy));
+        return res;
+      })
+      .catch(() => caches.match(e.request, { ignoreSearch: true }))
   );
 });

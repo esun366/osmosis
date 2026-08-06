@@ -21,6 +21,24 @@
   color-scheme: light;
 }
 
+/* Dark is a deliberate choice via the corner button, never the OS setting. */
+:root[data-theme="dark"] {
+  --paper: #171410;
+  --paper-raised: #1e1a14;
+  --ink: #e8e1d3;
+  --ink-soft: #b3aa97;
+  --ink-faint: #877d6c;
+  --accent: #d08a66;
+  --rule: color-mix(in srgb, var(--ink) 16%, transparent);
+  --rule-strong: color-mix(in srgb, var(--ink) 55%, transparent);
+  --art-opacity: 0.38;
+  --art-filter: brightness(0.72) saturate(0.85);
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] img { filter: brightness(0.88) contrast(1.02); }
+:root[data-theme="dark"] body::after { mix-blend-mode: screen; opacity: 0.035; }
+
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 [hidden] { display: none !important; }
@@ -140,9 +158,26 @@ html[data-slide="back"]::view-transition-new(edition) {
 /* ---------- masthead: a printed nameplate ---------- */
 
 .site-header {
+  position: relative;
   background: var(--paper);
   border-top: 1px solid var(--rule-strong);
   padding-top: 14px;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  padding: 0.5em 0.9em;
+  border-color: var(--rule);
+  color: var(--ink-faint);
+}
+.theme-toggle:hover { color: var(--paper); }
+
+@media (max-width: 560px) {
+  .theme-toggle { position: static; margin: 8px auto 2px; display: block; }
 }
 
 .header-inner {

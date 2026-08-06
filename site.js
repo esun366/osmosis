@@ -57,8 +57,42 @@
       });
   }
 
+  // ---------- theme toggle ----------
+  // Default is the single paper theme; a corner button switches to dark.
+  // The choice persists in localStorage and is applied pre-paint by a tiny
+  // inline script in each page's <head>.
+  const headerInner = document.querySelector(".header-inner");
+  if (headerInner) {
+    const btn = document.createElement("button");
+    btn.className = "theme-toggle";
+    const setLabel = () => {
+      const dark = document.documentElement.dataset.theme === "dark";
+      btn.textContent = dark ? "Light mode" : "Dark mode";
+    };
+    setLabel();
+    btn.addEventListener("click", () => {
+      const dark = document.documentElement.dataset.theme === "dark";
+      if (dark) {
+        delete document.documentElement.dataset.theme;
+        localStorage.setItem("osmosis-theme", "light");
+      } else {
+        document.documentElement.dataset.theme = "dark";
+        localStorage.setItem("osmosis-theme", "dark");
+      }
+      setLabel();
+    });
+    headerInner.appendChild(btn);
+  }
+
   // ---------- service worker (PWA) ----------
-  if ("serviceWorker" in navigator && location.protocol !== "file:") {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+  // On localhost, stay service-worker-free (and clean up any old one) so
+  // local previews always show the latest files.
+  if ("serviceWorker" in navigator) {
+    if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+      navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.unregister()));
+      if (window.caches) caches.keys().then((ks) => ks.forEach((k) => caches.delete(k)));
+    } else if (location.protocol !== "file:") {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
   }
 })();
