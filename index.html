@@ -4,19 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Osmosis — five minutes a day, against the noise</title>
-  <meta name="description" content="Everyone is doomscrolling. Osmosis is the other direction: one five-minute daily edition on something worth knowing. Classics, modern art, tech, languages.">
+  <meta name="description" content="Everyone is doomscrolling. Osmosis is the other direction: one five-minute daily edition on something worth knowing. Classics, modern culture, tech, languages.">
+  <meta property="og:title" content="Osmosis">
+  <meta property="og:description" content="Five minutes a day, against the noise. One short daily edition on something genuinely worth knowing.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171410" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Libre+Franklin:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128167;</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' fill='%23201c16'/><text x='32' y='47' font-family='Georgia,serif' font-size='44' text-anchor='middle' fill='%23f6f2e9'>O</text></svg>">
+  <link rel="apple-touch-icon" href="icon.svg">
 </head>
-<body>
+<body class="page-home">
   <header class="site-header">
     <div class="header-inner">
-      <a class="wordmark" href="./">osmosis</a>
+      <a class="wordmark" href="./">Osmosis</a>
       <nav class="site-nav">
         <a href="#channels">Channels</a>
+        <a href="identify.html">Identify</a>
         <a href="#newsletter">Newsletter</a>
         <a href="#about">About</a>
       </nav>
@@ -25,44 +33,30 @@
 
   <main>
     <section class="hero">
+      <p class="dateline" id="dateline">&nbsp;</p>
       <p class="hero-eyebrow">Learn by osmosis</p>
       <h1 class="hero-title">Five minutes a day,<br>against the noise.</h1>
       <p class="hero-sub">The feed wants your whole day and gives you nothing back. Osmosis is the other direction: one short daily edition on something genuinely worth knowing. Pick a channel, show up for five minutes, and let it accumulate.</p>
-      <a class="hero-cta" href="channel.html?c=classical">Read today's Classical edition &rarr;</a>
+      <a class="hero-cta" href="channel.html?c=classical">Read today&rsquo;s Classical edition &rarr;</a>
     </section>
 
+    <div class="ornament" aria-hidden="true">&#10086;</div>
+
     <section class="channels" id="channels">
-      <h2>Channels</h2>
-      <div class="channel-grid">
-        <a class="channel-card is-live" href="channel.html?c=classical">
-          <div class="channel-status">Daily</div>
-          <h3>Classical</h3>
-          <p class="channel-tagline">The canon, five works at a time</p>
-          <p class="channel-desc">One painting, one piece of music, one film, one novel, one poem — and why each one mattered enough to survive.</p>
-        </a>
-        <div class="channel-card is-soon">
-          <div class="channel-status">Coming soon</div>
-          <h3>Modern</h3>
-          <p class="channel-tagline">The new canon, decoded</p>
-          <p class="channel-desc">Older generations struggle to read newer art just as much as the reverse. Street art, sampling, video games, internet culture — the same five-minute treatment.</p>
-        </div>
-        <div class="channel-card is-soon">
-          <div class="channel-status">Coming soon</div>
-          <h3>Tech</h3>
-          <p class="channel-tagline">What actually mattered this week</p>
-          <p class="channel-desc">One idea, one breakthrough, one company, one paper, one tool — signal only, no hype cycle.</p>
-        </div>
-        <div class="channel-card is-soon">
-          <div class="channel-status">Coming soon</div>
-          <h3>Language</h3>
-          <p class="channel-tagline">A language, absorbed daily</p>
-          <p class="channel-desc">A phrase, a pattern, a piece of culture — five minutes a day toward actually understanding another language.</p>
-        </div>
+      <h2 class="section-title">The Channels</h2>
+      <div class="channel-grid" id="channel-grid">
+        <p class="loading">Loading channels&hellip;</p>
       </div>
     </section>
 
+    <section class="identify-teaser">
+      <h2 class="section-title">Out in the world?</h2>
+      <p>Standing in front of a painting you don&rsquo;t recognize, or hearing a piece you can&rsquo;t name? Point your camera at it — or let it listen — and get the same one-minute &ldquo;why it matters&rdquo; treatment, on the spot.</p>
+      <a class="text-cta" href="identify.html">Try Identify &rarr;</a>
+    </section>
+
     <section class="newsletter" id="newsletter">
-      <h2>The morning edition, in your inbox</h2>
+      <h2 class="section-title">The morning edition, in your inbox</h2>
       <p>Get your channels delivered each morning. Read it with your coffee; listen to it on your commute.</p>
       <form id="newsletter-form" novalidate>
         <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" required autocomplete="email">
@@ -72,16 +66,18 @@
     </section>
 
     <section class="about" id="about">
-      <h2>About</h2>
+      <h2 class="section-title">About</h2>
       <p>There is more noise than ever and less signal. Everyone knows the feeling of surfacing from an hour of scrolling with nothing to show for it. <strong>Osmosis</strong> is built on a simple bet: five focused minutes a day, every day, is enough to genuinely learn something &mdash; a canon, a craft, a language &mdash; almost without noticing. Absorption over effort.</p>
-      <p>Each channel is a daily edition: a handful of pieces, each explained in about a minute, readable over coffee or listenable on a walk. <a href="channel.html?c=classical">Classical</a> is the first channel; more are on the way.</p>
+      <p>Each channel is a daily edition: a handful of pieces, each explained in about a minute, readable over coffee or listenable on a walk. Start with <a href="channel.html?c=classical">Classical</a>, or browse each channel&rsquo;s archive to catch up on what you missed.</p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Osmosis &mdash; five minutes a day, against the noise. Images via Wikimedia Commons.</p>
+    <div class="ornament" aria-hidden="true">&#10086;</div>
+    <p>Osmosis &mdash; five minutes a day, against the noise.<br>Set in Cormorant Garamond &amp; Newsreader &middot; Images via Wikimedia Commons &middot; MMXXVI</p>
   </footer>
 
+  <script src="site.js"></script>
   <script src="newsletter.js"></script>
 </body>
 </html>

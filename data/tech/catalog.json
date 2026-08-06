@@ -1,0 +1,372 @@
+{
+  "idea": [
+    {
+      "id": "turing-machine",
+      "title": "The Turing Machine",
+      "creator": "Alan Turing",
+      "year": "1936",
+      "period": "Foundations of computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Turing_Machine_Model_Davey_2012.jpg/960px-Turing_Machine_Model_Davey_2012.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Turing_machine"
+    },
+    {
+      "id": "information-theory",
+      "title": "Information Theory",
+      "creator": "Claude Shannon",
+      "year": "1948",
+      "period": "Postwar Bell Labs",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/ClaudeShannon_MFO3807.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Information_theory"
+    },
+    {
+      "id": "public-key-cryptography",
+      "title": "Public-Key Cryptography",
+      "creator": "Whitfield Diffie & Martin Hellman",
+      "year": "1976",
+      "period": "Modern cryptography",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Whitfield_Diffie_Royal_Society.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Public-key_cryptography"
+    },
+    {
+      "id": "packet-switching",
+      "title": "Packet Switching",
+      "creator": "Paul Baran & Donald Davies",
+      "year": "1964",
+      "period": "Cold War networking",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Paul_Baran.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Packet_switching"
+    },
+    {
+      "id": "moores-law",
+      "title": "Moore's Law",
+      "creator": "Gordon Moore",
+      "year": "1965",
+      "period": "Semiconductor era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Moore%27s_Law_Transistor_Count_1970-2020.png/960px-Moore%27s_Law_Transistor_Count_1970-2020.png",
+      "wiki": "https://en.wikipedia.org/wiki/Moore%27s_law"
+    },
+    {
+      "id": "open-source",
+      "title": "Open Source",
+      "creator": "Richard Stallman & Eric S. Raymond",
+      "year": "1983–1998",
+      "period": "Software culture",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Richard_Stallman_Bologna_2024_abc1.jpg/960px-Richard_Stallman_Bologna_2024_abc1.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Open-source_software"
+    },
+    {
+      "id": "graphical-user-interface",
+      "title": "The Graphical User Interface",
+      "creator": "Douglas Engelbart & Xerox PARC",
+      "year": "1968–1973",
+      "period": "Personal computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Xero_Alto_Computer.jpg/960px-Xero_Alto_Computer.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Graphical_user_interface"
+    },
+    {
+      "id": "hypertext",
+      "title": "Hypertext",
+      "creator": "Ted Nelson",
+      "year": "1965",
+      "period": "Pre-web computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Ted_Nelson_cropped.jpg/960px-Ted_Nelson_cropped.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Hypertext"
+    }
+  ],
+  "breakthrough": [
+    {
+      "id": "transistor",
+      "title": "The Transistor",
+      "creator": "John Bardeen, Walter Brattain & William Shockley",
+      "year": "1947",
+      "period": "Bell Labs era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Replica-of-first-transistor.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Transistor"
+    },
+    {
+      "id": "integrated-circuit",
+      "title": "The Integrated Circuit",
+      "creator": "Jack Kilby & Robert Noyce",
+      "year": "1958",
+      "period": "Early semiconductor era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Jack_Kilby_%28cropped%29.png",
+      "wiki": "https://en.wikipedia.org/wiki/Integrated_circuit"
+    },
+    {
+      "id": "gps",
+      "title": "The Global Positioning System",
+      "creator": "Bradford Parkinson & the U.S. Air Force",
+      "year": "1978",
+      "period": "Satellite navigation",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/GPS_Block_IIIA.jpg/960px-GPS_Block_IIIA.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+    },
+    {
+      "id": "lithium-ion-battery",
+      "title": "The Lithium-Ion Battery",
+      "creator": "John Goodenough, Stanley Whittingham & Akira Yoshino",
+      "year": "1991",
+      "period": "Portable electronics era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Nobel_9_Dec_2019_029_copy_%2849204051647%29_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Lithium-ion_battery"
+    },
+    {
+      "id": "optical-fiber",
+      "title": "Low-Loss Optical Fiber",
+      "creator": "Charles K. Kao",
+      "year": "1966–1970",
+      "period": "Telecommunications",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Fibreoptic.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Optical_fiber"
+    },
+    {
+      "id": "world-wide-web",
+      "title": "The World Wide Web",
+      "creator": "Tim Berners-Lee",
+      "year": "1989",
+      "period": "Internet era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/960px-First_Web_Server.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "id": "crispr",
+      "title": "CRISPR Gene Editing",
+      "creator": "Jennifer Doudna & Emmanuelle Charpentier",
+      "year": "2012",
+      "period": "Biotechnology",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg/960px-Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/CRISPR"
+    },
+    {
+      "id": "iphone",
+      "title": "The iPhone",
+      "creator": "Apple Inc.",
+      "year": "2007",
+      "period": "Mobile computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9e/IPhone_First_Generation_8GB_%283677961514%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+    }
+  ],
+  "company": [
+    {
+      "id": "bell-labs",
+      "title": "Bell Labs",
+      "creator": "AT&T & Western Electric",
+      "year": "1925",
+      "period": "Industrial research",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Bell_Works_Primary_Building_%28110125%29.jpg/960px-Bell_Works_Primary_Building_%28110125%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Bell_Labs"
+    },
+    {
+      "id": "ibm",
+      "title": "IBM",
+      "creator": "Charles Flint & Thomas J. Watson Sr.",
+      "year": "1911",
+      "period": "Mainframe era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/IBM_System_360_model_30_profile.agr.jpg/960px-IBM_System_360_model_30_profile.agr.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/IBM"
+    },
+    {
+      "id": "intel",
+      "title": "Intel",
+      "creator": "Robert Noyce & Gordon Moore",
+      "year": "1968",
+      "period": "Silicon Valley",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Intel_C4004.jpg/960px-Intel_C4004.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Intel"
+    },
+    {
+      "id": "xerox-parc",
+      "title": "Xerox PARC",
+      "creator": "Xerox Corporation",
+      "year": "1970",
+      "period": "Personal computing research",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Xerox_PARC_in_1977.jpg/960px-Xerox_PARC_in_1977.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/PARC_(company)"
+    },
+    {
+      "id": "fairchild-semiconductor",
+      "title": "Fairchild Semiconductor",
+      "creator": "The \"Traitorous Eight\"",
+      "year": "1957",
+      "period": "Birth of Silicon Valley",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Fairchild_Bldg.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Fairchild_Semiconductor"
+    },
+    {
+      "id": "apple",
+      "title": "Apple",
+      "creator": "Steve Jobs, Steve Wozniak & Ronald Wayne",
+      "year": "1976",
+      "period": "Personal computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg/960px-Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Apple_Inc."
+    },
+    {
+      "id": "google",
+      "title": "Google",
+      "creator": "Larry Page & Sergey Brin",
+      "year": "1998",
+      "period": "Web era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/960px-Googleplex_HQ_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Google"
+    },
+    {
+      "id": "arm",
+      "title": "ARM",
+      "creator": "Acorn, Apple & VLSI Technology",
+      "year": "1990",
+      "period": "Mobile & embedded computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/ARM-Cambridge.jpg/960px-ARM-Cambridge.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Arm_Holdings"
+    }
+  ],
+  "paper": [
+    {
+      "id": "shannon-1948",
+      "title": "A Mathematical Theory of Communication",
+      "creator": "Claude Shannon",
+      "year": "1948",
+      "period": "Information theory",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg/960px-C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication"
+    },
+    {
+      "id": "turing-1950",
+      "title": "Computing Machinery and Intelligence",
+      "creator": "Alan Turing",
+      "year": "1950",
+      "period": "Foundations of AI",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence"
+    },
+    {
+      "id": "codd-1970",
+      "title": "A Relational Model of Data for Large Shared Data Banks",
+      "creator": "Edgar F. Codd",
+      "year": "1970",
+      "period": "Database theory",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/A_Relational_Model_of_Data_for_Large_Shared_Data_Banks"
+    },
+    {
+      "id": "cerf-kahn-1974",
+      "title": "A Protocol for Packet Network Intercommunication",
+      "creator": "Vint Cerf & Robert Kahn",
+      "year": "1974",
+      "period": "Internet foundations",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Dr_Vint_Cerf_ForMemRS_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+    },
+    {
+      "id": "no-silver-bullet",
+      "title": "No Silver Bullet",
+      "creator": "Fred Brooks",
+      "year": "1986",
+      "period": "Software engineering",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fred_Brooks_%28cropped_square%29.jpg/960px-Fred_Brooks_%28cropped_square%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/No_Silver_Bullet"
+    },
+    {
+      "id": "anatomy-of-a-search-engine",
+      "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine",
+      "creator": "Sergey Brin & Larry Page",
+      "year": "1998",
+      "period": "Web search",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/PageRanks-Example.svg/960px-PageRanks-Example.svg.png",
+      "wiki": "https://en.wikipedia.org/wiki/PageRank"
+    },
+    {
+      "id": "bitcoin-whitepaper",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "creator": "Satoshi Nakamoto",
+      "year": "2008",
+      "period": "Cryptocurrency",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Bitcoin.svg/960px-Bitcoin.svg.png",
+      "wiki": "https://en.wikipedia.org/wiki/Bitcoin"
+    },
+    {
+      "id": "attention-is-all-you-need",
+      "title": "Attention Is All You Need",
+      "creator": "Vaswani et al. (Google Brain)",
+      "year": "2017",
+      "period": "Deep learning",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/The-Transformer-model-architecture.png",
+      "wiki": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need"
+    }
+  ],
+  "tool": [
+    {
+      "id": "unix",
+      "title": "UNIX",
+      "creator": "Ken Thompson & Dennis Ritchie",
+      "year": "1969",
+      "period": "Bell Labs era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Simh-pdp11-unix-sysiii.png",
+      "wiki": "https://en.wikipedia.org/wiki/Unix"
+    },
+    {
+      "id": "c-language",
+      "title": "The C Programming Language",
+      "creator": "Dennis Ritchie",
+      "year": "1972",
+      "period": "Systems programming",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/The_C_Programming_Language%2C_First_Edition_Cover.svg/960px-The_C_Programming_Language%2C_First_Edition_Cover.svg.png",
+      "wiki": "https://en.wikipedia.org/wiki/C_(programming_language)"
+    },
+    {
+      "id": "git",
+      "title": "Git",
+      "creator": "Linus Torvalds",
+      "year": "2005",
+      "period": "Open-source era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg/960px-LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Git"
+    },
+    {
+      "id": "sql",
+      "title": "SQL",
+      "creator": "Donald Chamberlin & Raymond Boyce",
+      "year": "1974",
+      "period": "Database era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/62/Don_Chamberlin_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/SQL"
+    },
+    {
+      "id": "tcp-ip",
+      "title": "TCP/IP",
+      "creator": "Vint Cerf & Robert Kahn",
+      "year": "1983",
+      "period": "Internet infrastructure",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Arpanet_logical_map%2C_march_1977.png/960px-Arpanet_logical_map%2C_march_1977.png",
+      "wiki": "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+    },
+    {
+      "id": "visicalc",
+      "title": "VisiCalc",
+      "creator": "Dan Bricklin & Bob Frankston",
+      "year": "1979",
+      "period": "Personal computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Visicalc.png",
+      "wiki": "https://en.wikipedia.org/wiki/VisiCalc"
+    },
+    {
+      "id": "tex",
+      "title": "TeX",
+      "creator": "Donald Knuth",
+      "year": "1978",
+      "period": "Digital typesetting",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Donald_Ervin_Knuth_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/TeX"
+    },
+    {
+      "id": "vim",
+      "title": "Vim",
+      "creator": "Bram Moolenaar",
+      "year": "1991",
+      "period": "Open-source era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Vimlogo.svg/960px-Vimlogo.svg.png",
+      "wiki": "https://en.wikipedia.org/wiki/Vim_(text_editor)"
+    }
+  ]
+}

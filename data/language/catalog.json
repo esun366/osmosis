@@ -1,0 +1,388 @@
+{
+  "phrase": [
+    {
+      "id": "carpe-diem",
+      "title": "Carpe diem",
+      "creator": "Latin (Horace)",
+      "year": "23 BC",
+      "period": "Roman lyric poetry",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Carpe_diem",
+      "excerpt": "carpe diem, quam minimum credula postero — 'pluck the day, trusting tomorrow as little as possible'"
+    },
+    {
+      "id": "cest-la-vie",
+      "title": "C'est la vie",
+      "creator": "French",
+      "year": "19th c.",
+      "period": "French idiom",
+      "image": null,
+      "wiki": "https://en.wiktionary.org/wiki/c%27est_la_vie",
+      "excerpt": "c'est la vie — 'that's life': the shrug that accepts what can't be helped"
+    },
+    {
+      "id": "inshallah",
+      "title": "Inshallah",
+      "creator": "Arabic",
+      "year": "7th c. (Qur'anic)",
+      "period": "Classical Arabic",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Inshallah",
+      "excerpt": "إن شاء الله (in shā' Allāh) — 'if God wills': the future, held loosely"
+    },
+    {
+      "id": "hakuna-matata",
+      "title": "Hakuna matata",
+      "creator": "Swahili",
+      "year": "20th c.",
+      "period": "East African coast",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Hakuna_matata",
+      "excerpt": "hakuna matata — 'there are no troubles here'"
+    },
+    {
+      "id": "dolce-far-niente",
+      "title": "Dolce far niente",
+      "creator": "Italian",
+      "year": "attested by the 18th c.",
+      "period": "Italian idiom",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Dolce_far_niente",
+      "excerpt": "dolce far niente — 'the sweetness of doing nothing'"
+    },
+    {
+      "id": "memento-mori",
+      "title": "Memento mori",
+      "creator": "Latin",
+      "year": "Roman era",
+      "period": "Classical and medieval Latin",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Braque_Family_Triptych_closed_WGA.jpg/960px-Braque_Family_Triptych_closed_WGA.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Memento_mori",
+      "excerpt": "memento mori — 'remember that you must die'"
+    },
+    {
+      "id": "namaste",
+      "title": "Namaste",
+      "creator": "Sanskrit / Hindi",
+      "year": "Vedic roots",
+      "period": "South Asia",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Namaste",
+      "excerpt": "नमस्ते (namaste) — 'I bow to you'"
+    },
+    {
+      "id": "que-sera-sera",
+      "title": "Que será, será",
+      "creator": "Pseudo-Spanish (coined in English)",
+      "year": "16th-c. motto; 1956 song",
+      "period": "Tudor England to Hollywood",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/DorisDay-midnightlace-full.jpg/960px-DorisDay-midnightlace-full.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Que_Sera,_Sera_(Whatever_Will_Be,_Will_Be)",
+      "excerpt": "que será, será — 'whatever will be, will be'"
+    }
+  ],
+  "word": [
+    {
+      "id": "saudade",
+      "title": "Saudade",
+      "creator": "Portuguese",
+      "year": "attested 13th c.",
+      "period": "Galician-Portuguese lyric",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Saudade",
+      "excerpt": "saudade — longing for what is absent; the love that remains"
+    },
+    {
+      "id": "schadenfreude",
+      "title": "Schadenfreude",
+      "creator": "German",
+      "year": "borrowed into English 1850s",
+      "period": "German compound",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Schadenfreude",
+      "excerpt": "Schadenfreude — 'harm-joy': pleasure taken in another's misfortune"
+    },
+    {
+      "id": "hygge",
+      "title": "Hygge",
+      "creator": "Danish",
+      "year": "attested 19th c.",
+      "period": "Scandinavian everyday life",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Hygge",
+      "excerpt": "hygge — candlelit coziness, shared and unhurried"
+    },
+    {
+      "id": "wabi-sabi",
+      "title": "Wabi-sabi",
+      "creator": "Japanese",
+      "year": "15th-c. tea aesthetics",
+      "period": "Muromachi Japan",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Wabi-sabi",
+      "excerpt": "侘寂 (wabi-sabi) — beauty in the imperfect, impermanent, and incomplete"
+    },
+    {
+      "id": "ubuntu",
+      "title": "Ubuntu",
+      "creator": "Nguni Bantu (Zulu, Xhosa)",
+      "year": "attested 19th c.",
+      "period": "Southern Africa",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Ubuntu_philosophy",
+      "excerpt": "ubuntu — 'I am because we are'"
+    },
+    {
+      "id": "sisu",
+      "title": "Sisu",
+      "creator": "Finnish",
+      "year": "centuries old; national byword by the 1920s",
+      "period": "Finland",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Sisu",
+      "excerpt": "sisu — grim, quiet grit past the point where courage runs out"
+    },
+    {
+      "id": "han",
+      "title": "Han",
+      "creator": "Korean",
+      "year": "20th-c. concept with older roots",
+      "period": "Korea",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Han_(cultural)",
+      "excerpt": "한 (han) — sorrow, grievance, and endurance settled deep in the grain"
+    },
+    {
+      "id": "sprezzatura",
+      "title": "Sprezzatura",
+      "creator": "Italian",
+      "year": "coined 1528",
+      "period": "Italian Renaissance",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Sprezzatura",
+      "excerpt": "sprezzatura — studied carelessness; the art of hiding art"
+    }
+  ],
+  "pattern": [
+    {
+      "id": "tonal-languages",
+      "title": "Tonal Languages",
+      "creator": "Mandarin, Yoruba, Thai, and others",
+      "year": "ancient",
+      "period": "Phonology",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Tone_(linguistics)"
+    },
+    {
+      "id": "grammatical-gender",
+      "title": "Grammatical Gender",
+      "creator": "Indo-European, Semitic, Bantu families",
+      "year": "ancient",
+      "period": "Morphology",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Grammatical_gender"
+    },
+    {
+      "id": "code-switching",
+      "title": "Code-Switching",
+      "creator": "Bilingual communities everywhere",
+      "year": "named mid-20th c.",
+      "period": "Sociolinguistics",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Code-switching"
+    },
+    {
+      "id": "great-vowel-shift",
+      "title": "The Great Vowel Shift",
+      "creator": "English",
+      "year": "c. 1400–1700",
+      "period": "Historical linguistics",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Great_Vowel_Shift2b.svg/960px-Great_Vowel_Shift2b.svg.png",
+      "wiki": "https://en.wikipedia.org/wiki/Great_Vowel_Shift"
+    },
+    {
+      "id": "loanwords",
+      "title": "Loanwords",
+      "creator": "Every living language",
+      "year": "term calqued from German, 19th c.",
+      "period": "Lexicology",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Loanword"
+    },
+    {
+      "id": "japanese-honorifics",
+      "title": "Japanese Honorifics (Keigo)",
+      "creator": "Japanese",
+      "year": "attested since Old Japanese",
+      "period": "Sociolinguistics",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Honorific_speech_in_Japanese"
+    },
+    {
+      "id": "linguistic-relativity",
+      "title": "Linguistic Relativity",
+      "creator": "Edward Sapir & Benjamin Lee Whorf",
+      "year": "1929–1956",
+      "period": "American linguistics",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Benjamin_Lee_Whorf_by_Bachrach_%28cropped%29.jpg/960px-Benjamin_Lee_Whorf_by_Bachrach_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Linguistic_relativity"
+    },
+    {
+      "id": "history-of-the-alphabet",
+      "title": "The Alphabet",
+      "creator": "Semitic workers in Egypt",
+      "year": "c. 1900–1500 BC",
+      "period": "Bronze Age",
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a9/Ba%60alat.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/History_of_the_alphabet"
+    }
+  ],
+  "roots": [
+    {
+      "id": "salary",
+      "title": "Salary",
+      "creator": "Latin salarium, 'salt money'",
+      "year": "in English c. 1300",
+      "period": "Etymology",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_14.jpg/960px-Rock_salt_%28halitite%29_%28Billianwala_Salt_Member%2C_Salt_Range_Formation%2C_Ediacaran_to_Lower_Cambrian%3B_Khewra_Salt_Mine%2C_Salt_Range%2C_Pakistan%29_14.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Salary"
+    },
+    {
+      "id": "quarantine",
+      "title": "Quarantine",
+      "creator": "Venetian quarantena, 'forty days'",
+      "year": "in English 17th c.",
+      "period": "Etymology",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Quarantine"
+    },
+    {
+      "id": "robot",
+      "title": "Robot",
+      "creator": "Czech robota, 'forced labor'",
+      "year": "1920",
+      "period": "Etymology",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Robot"
+    },
+    {
+      "id": "avocado",
+      "title": "Avocado",
+      "creator": "Nahuatl āhuacatl",
+      "year": "in English 1690s",
+      "period": "Etymology",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/960px-Persea_americana_fruit_2.JPG",
+      "wiki": "https://en.wikipedia.org/wiki/Avocado"
+    },
+    {
+      "id": "disaster",
+      "title": "Disaster",
+      "creator": "Italian disastro, 'ill-starred'",
+      "year": "in English late 16th c.",
+      "period": "Etymology",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Disaster"
+    },
+    {
+      "id": "assassin",
+      "title": "Assassin",
+      "creator": "Arabic ḥashshāshīn",
+      "year": "in English 16th c.",
+      "period": "Etymology",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/Assassination_of_Nizam_al-Mulk.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Order_of_Assassins"
+    },
+    {
+      "id": "ketchup",
+      "title": "Ketchup",
+      "creator": "Hokkien kê-tsiap, fish sauce",
+      "year": "in English 1690s",
+      "period": "Etymology",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Ketchup_20160918_181342_%28cropped%29.jpg/960px-Ketchup_20160918_181342_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Ketchup"
+    },
+    {
+      "id": "ok",
+      "title": "OK",
+      "creator": "American English",
+      "year": "1839",
+      "period": "Etymology",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/OK"
+    }
+  ],
+  "culture": [
+    {
+      "id": "haiku",
+      "title": "Haiku",
+      "creator": "Japanese tradition (Matsuo Bashō)",
+      "year": "17th c.",
+      "period": "Edo Japan",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Basho_Horohoroto.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Haiku"
+    },
+    {
+      "id": "oxford-english-dictionary",
+      "title": "The Oxford English Dictionary",
+      "creator": "James Murray & hundreds of volunteers",
+      "year": "1857–1928",
+      "period": "Victorian Britain",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/OED2_volumes.jpg/960px-OED2_volumes.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Oxford_English_Dictionary"
+    },
+    {
+      "id": "rosetta-stone",
+      "title": "The Rosetta Stone",
+      "creator": "Priests of Ptolemy V",
+      "year": "196 BC",
+      "period": "Ptolemaic Egypt",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/960px-Rosetta_Stone.JPG",
+      "wiki": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+    },
+    {
+      "id": "printing-press",
+      "title": "The Printing Press",
+      "creator": "Johannes Gutenberg",
+      "year": "c. 1440",
+      "period": "Renaissance Europe",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Gutenberg_press.png/960px-Gutenberg_press.png",
+      "wiki": "https://en.wikipedia.org/wiki/Printing_press"
+    },
+    {
+      "id": "cyrillic-script",
+      "title": "The Cyrillic Script",
+      "creator": "Disciples of Cyril and Methodius",
+      "year": "c. 893",
+      "period": "First Bulgarian Empire",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ostromirovo.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Cyrillic_script"
+    },
+    {
+      "id": "esperanto",
+      "title": "Esperanto",
+      "creator": "L. L. Zamenhof",
+      "year": "1887",
+      "period": "Constructed languages",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Zamenhof_portreto.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Esperanto"
+    },
+    {
+      "id": "nicaraguan-sign-language",
+      "title": "Nicaraguan Sign Language",
+      "creator": "Deaf schoolchildren of Managua",
+      "year": "1980s",
+      "period": "Modern linguistics",
+      "image": null,
+      "wiki": "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language"
+    },
+    {
+      "id": "icelandic-sagas",
+      "title": "The Sagas of Icelanders",
+      "creator": "Anonymous Icelanders",
+      "year": "13th–14th c.",
+      "period": "Medieval Iceland",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Njal_saga_-_Skarphedinn.jpg/960px-Njal_saga_-_Skarphedinn.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Sagas_of_Icelanders"
+    }
+  ]
+}

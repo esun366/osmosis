@@ -1,0 +1,60 @@
+{
+  "date": "2026-08-06",
+  "items": [
+    {
+      "category": "art",
+      "id": "girl-with-balloon",
+      "title": "Girl with Balloon",
+      "creator": "Banksy",
+      "year": "2002",
+      "period": "Street art",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/77/Girl_with_balloon.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Girl_with_Balloon",
+      "essay": "A girl in black silhouette reaches toward a red, heart-shaped balloon that has slipped — or been released — just beyond her fingers. Banksy first stenciled the image in 2002, on London's Waterloo Bridge and on a Shoreditch wall, adding beside one version the words \"There is always hope.\" Whether she is losing the balloon or letting it go is deliberately undecidable, which lets the picture read as grief or as optimism depending on who is looking, and helps explain how a piece of guerrilla graffiti became one of the most reproduced images of its century. In a 2017 poll, the British public voted it the nation's favourite artwork, ahead of Constable's The Hay Wain.\n\nIts strangest chapter came at Sotheby's London on 5 October 2018. Moments after a framed canvas version hammered for just over one million pounds, an alarm sounded and the picture slid through a shredder Banksy had hidden in the frame years earlier, emerging in neat strips before jamming halfway down. \"Going, going, gone...\" the artist posted on Instagram, alongside a line he attributed to Picasso: the urge to destroy is also a creative urge. The stunned buyer kept the half-destroyed work, now retitled Love is in the Bin. When it returned to auction in 2021, it sold for 18.6 million pounds — roughly eighteen times the price of the intact version.\n\nThat is the Banksy paradox in miniature. A still-anonymous stencil artist from Bristol built a career mocking the art market, and the market responded by paying fortunes for the mockery. The girl keeps reaching, the balloon keeps escaping, and the joke keeps appreciating."
+    },
+    {
+      "category": "music",
+      "id": "rappers-delight",
+      "title": "Rapper's Delight",
+      "creator": "The Sugarhill Gang",
+      "year": "1979",
+      "period": "Old-school hip-hop",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Rapper%27s_Delight_%28Long_version%29_by_Sugarhill_Gang_US_12-inch_vinyl_red_label.png",
+      "wiki": "https://en.wikipedia.org/wiki/Rapper%27s_Delight",
+      "essay": "For its first six years, hip-hop refused to be recorded. Born at Bronx block parties around 1973, it was live music — DJs stretching drum breaks while MCs worked the crowd — and many of its stars assumed that pressing it onto vinyl would kill the point, like bottling a party. Sylvia Robinson, a former R&B singer running the struggling Sugar Hill label out of Englewood, New Jersey, heard a rapper electrify a Harlem club in 1979 and decided they were wrong.\n\nUnable to recruit the Bronx's established MCs, she built a group from scratch. Big Bank Hank was discovered rapping along to a cassette while tossing dough at the pizza parlor he managed; he auditioned on the spot in Robinson's car outside. With Wonder Mike and Master Gee he became the Sugarhill Gang, and the trio recorded nearly fifteen minutes of rhymes over a house band's note-for-note replay of the bassline from Chic's \"Good Times.\" Nile Rodgers heard it in a club and threatened to sue; he and Bernard Edwards settled for songwriting credit. Hank's verses were borrowed too — lifted from the rhyme book of the Bronx MC Grandmaster Caz, so faithfully that Hank spells out Caz's alias, Casanova Fly, on the record. Caz never saw a dollar.\n\n\"I said a hip hop, the hippie, the hippie to the hip hip hop\" — for millions of listeners, Wonder Mike's opening line was the first rap they ever heard. The single cracked the Billboard Top 40, sold millions of copies worldwide, and proved a Bronx party could fit on a record. Hip-hop's life as an industry begins here, with three unknowns and a borrowed bassline."
+    },
+    {
+      "category": "film",
+      "id": "spirited-away",
+      "title": "Spirited Away",
+      "creator": "Hayao Miyazaki",
+      "year": "2001",
+      "period": "Japanese animation",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Japanese_poster.png",
+      "wiki": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "essay": "Ten-year-old Chihiro is sulking in the back seat of the family car, mourning a move to a new town, when her father takes a wrong turn. Her parents gorge themselves at what looks like an abandoned theme park and are turned into pigs; night falls, spirits pour in, and Chihiro finds herself trapped in a bathhouse where Japan's eight million gods come to soak. The witch who runs it, Yubaba, confiscates her name and rebrands her \"Sen\" — and in this world, forgetting your name means never finding your way home.\n\nHayao Miyazaki made the film for the ten-year-old daughters of friends who summered at his mountain cabin, and he refused to give them an idealized heroine: Chihiro is ordinary, scowling, and slowly, believably brave. The bathhouse's most memorable customer — a reeking \"stink spirit\" who turns out to be a polluted river god — came from Miyazaki's own life; he once helped clean a river and watched a bicycle dragged from the sludge, an image the film restages almost exactly. Drawn largely by hand at Studio Ghibli, the spirit world runs with the deadpan logic of a workplace: the gods need baths, the boiler man needs workers, everyone needs a job.\n\nIn Japan it overtook Titanic to become the highest-grossing film in the country's history, a record it held for nearly two decades. It shared the Golden Bear at Berlin — the first animated film to take the festival's top prize — and won the 2003 Academy Award for Best Animated Feature, still the only hand-drawn, non-English-language film to do so. Miyazaki skipped the ceremony, saying he could not celebrate in a country then bombing Iraq."
+    },
+    {
+      "category": "game",
+      "id": "super-mario-bros",
+      "title": "Super Mario Bros.",
+      "creator": "Nintendo (Shigeru Miyamoto)",
+      "year": "1985",
+      "period": "8-bit console era",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png",
+      "wiki": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+      "essay": "In 1985 the American video game industry was a punchline. The market had crashed two years earlier — unsold Atari cartridges were infamously bulldozed into a New Mexico landfill — and retailers had written games off as a dead fad. Nintendo had to smuggle its console into US stores disguised as a toy, bundled with a plastic robot. What actually revived the industry was a cartridge holding roughly forty kilobytes of data: Super Mario Bros.\n\nShigeru Miyamoto and Takashi Tezuka drew its levels on graph paper, and the opening screen is still studied by designers. World 1-1 teaches the entire game without a word of text: the first Goomba shuffles toward you so that jumping becomes the obvious escape, and the blocks overhead are placed so that same jump reveals a power-up mushroom. Mario himself was born of technical poverty. In 1981's Donkey Kong he was \"Jumpman\" — a mustache because pixels couldn't draw a mouth, a cap to avoid animating hair, overalls so his arms stayed visible — before being renamed after Mario Segale, the landlord of Nintendo of America's warehouse. Koji Kondo's bouncing overworld theme, composed on a small keyboard, is now among the most recognized melodies written in the past half century.\n\nBundled with the NES, the game sold more than forty million copies and set down the grammar an entire medium still speaks: run right, jump, discover. Sonic, Celeste, and every side-scroller since are dialects of it, and Mario — a plumber invented to fit inside sixteen pixels — became the most famous character his medium has ever produced."
+    },
+    {
+      "category": "internet",
+      "id": "me-at-the-zoo",
+      "title": "Me at the zoo",
+      "creator": "Jawed Karim",
+      "year": "2005",
+      "period": "Early YouTube",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Me_at_the_zoo.webm/250px--Me_at_the_zoo.webm.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Me_at_the_zoo",
+      "essay": "\"All right, so here we are in front of the, uh, elephants,\" says a 25-year-old in a rumpled jacket. \"The cool thing about these guys is that they have really, really, really long trunks. And that's cool. And that's pretty much all there is to say.\" Nineteen seconds, shot by a friend at the San Diego Zoo on April 23, 2005. The uploader was Jawed Karim, the channel was \"jawed,\" and the clip — \"Me at the zoo\" — was the first video ever posted to YouTube, a site Karim had just co-founded.\n\nKarim and his fellow ex-PayPal engineers Chad Hurley and Steve Chen had been frustrated in 2004 by how hard it was to find two clips online — Janet Jackson's Super Bowl mishap and footage of the Indian Ocean tsunami — and concluded the web needed a place where anyone could post video. An early version was even pitched as a dating site under the slogan \"Tune In, Hook Up\"; when no one submitted dating videos, the founders opened it to everything. Barely eighteen months after the elephants, Google bought YouTube for 1.65 billion dollars.\n\nThe clip's banality is precisely its importance. Television required studios, transmitters, and permission; this was a guy at a zoo saying nothing much, published to the whole planet for free. Karim has since treated the video's description box as a bulletin board of protest, editing it in 2013 to object when commenting briefly required a Google+ account. The video itself stays frozen in 2005 — hundreds of millions of views and counting, the modest doorstep of a medium that now swallows hundreds of hours of new footage every minute."
+    }
+  ]
+}

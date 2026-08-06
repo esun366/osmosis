@@ -1,0 +1,372 @@
+{
+  "art": [
+    {
+      "id": "campbells-soup-cans",
+      "title": "Campbell's Soup Cans",
+      "creator": "Andy Warhol",
+      "year": "1962",
+      "period": "Pop Art",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg/960px-Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans"
+    },
+    {
+      "id": "untitled-basquiat-1982",
+      "title": "Untitled (Skull)",
+      "creator": "Jean-Michel Basquiat",
+      "year": "1982",
+      "period": "Neo-expressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f6/Untitled1982Basquiat.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Untitled_(1982_Basquiat_skull_painting)"
+    },
+    {
+      "id": "the-two-fridas",
+      "title": "The Two Fridas",
+      "creator": "Frida Kahlo",
+      "year": "1939",
+      "period": "Mexican modernism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f9/The_Two_Fridas.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Two_Fridas"
+    },
+    {
+      "id": "orange-red-yellow",
+      "title": "Orange, Red, Yellow",
+      "creator": "Mark Rothko",
+      "year": "1961",
+      "period": "Abstract Expressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/97/Orange%2C_Red%2C_Yellow.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Orange,_Red,_Yellow"
+    },
+    {
+      "id": "physical-impossibility-of-death",
+      "title": "The Physical Impossibility of Death in the Mind of Someone Living",
+      "creator": "Damien Hirst",
+      "year": "1991",
+      "period": "Young British Artists",
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/38/Hirst-Shark.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Physical_Impossibility_of_Death_in_the_Mind_of_Someone_Living"
+    },
+    {
+      "id": "sunflower-seeds",
+      "title": "Sunflower Seeds",
+      "creator": "Ai Weiwei",
+      "year": "2010",
+      "period": "Conceptual installation",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ai_Weiwei%27s_Sunflower_Seeds%2C_Tate_Modern.jpg/960px-Ai_Weiwei%27s_Sunflower_Seeds%2C_Tate_Modern.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Sunflower_Seeds_(artwork)"
+    },
+    {
+      "id": "maman",
+      "title": "Maman",
+      "creator": "Louise Bourgeois",
+      "year": "1999",
+      "period": "Contemporary sculpture",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Giant_spider_strikes_again%21.jpg/960px-Giant_spider_strikes_again%21.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Maman_(sculpture)"
+    },
+    {
+      "id": "girl-with-balloon",
+      "title": "Girl with Balloon",
+      "creator": "Banksy",
+      "year": "2002",
+      "period": "Street art",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/77/Girl_with_balloon.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Girl_with_Balloon"
+    }
+  ],
+  "music": [
+    {
+      "id": "sgt-peppers",
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "creator": "The Beatles",
+      "year": "1967",
+      "period": "Birth of the album era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg/960px-Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band"
+    },
+    {
+      "id": "rappers-delight",
+      "title": "Rapper's Delight",
+      "creator": "The Sugarhill Gang",
+      "year": "1979",
+      "period": "Old-school hip-hop",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Rapper%27s_Delight_%28Long_version%29_by_Sugarhill_Gang_US_12-inch_vinyl_red_label.png",
+      "wiki": "https://en.wikipedia.org/wiki/Rapper%27s_Delight"
+    },
+    {
+      "id": "trans-europe-express",
+      "title": "Trans-Europe Express",
+      "creator": "Kraftwerk",
+      "year": "1977",
+      "period": "Electronic pioneers",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/57/Trans-Europe_Express_German.png",
+      "wiki": "https://en.wikipedia.org/wiki/Trans-Europe_Express_(album)"
+    },
+    {
+      "id": "amen-brother",
+      "title": "Amen, Brother (the Amen break)",
+      "creator": "The Winstons",
+      "year": "1969",
+      "period": "Funk / breakbeat source",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Amen_Brother_7_inch_single.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Amen_break"
+    },
+    {
+      "id": "smells-like-teen-spirit",
+      "title": "Smells Like Teen Spirit",
+      "creator": "Nirvana",
+      "year": "1991",
+      "period": "Grunge",
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/3c/Smells_Like_Teen_Spirit.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit"
+    },
+    {
+      "id": "thriller",
+      "title": "Thriller",
+      "creator": "Michael Jackson",
+      "year": "1982",
+      "period": "Pop",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png",
+      "wiki": "https://en.wikipedia.org/wiki/Thriller_(album)"
+    },
+    {
+      "id": "discovery",
+      "title": "Discovery",
+      "creator": "Daft Punk",
+      "year": "2001",
+      "period": "French house",
+      "image": "https://upload.wikimedia.org/wikipedia/en/2/27/Daft_Punk_-_Discovery.png",
+      "wiki": "https://en.wikipedia.org/wiki/Discovery_(Daft_Punk_album)"
+    },
+    {
+      "id": "the-message",
+      "title": "The Message",
+      "creator": "Grandmaster Flash and the Furious Five",
+      "year": "1982",
+      "period": "Old-school hip-hop",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/fa/The_MessageGMF.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Message_(Grandmaster_Flash_and_the_Furious_Five_song)"
+    }
+  ],
+  "film": [
+    {
+      "id": "2001-a-space-odyssey",
+      "title": "2001: A Space Odyssey",
+      "creator": "Stanley Kubrick",
+      "year": "1968",
+      "period": "Science fiction",
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/11/2001_A_Space_Odyssey_%281968%29.png",
+      "wiki": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"
+    },
+    {
+      "id": "the-godfather",
+      "title": "The Godfather",
+      "creator": "Francis Ford Coppola",
+      "year": "1972",
+      "period": "New Hollywood",
+      "image": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Godfather"
+    },
+    {
+      "id": "psycho",
+      "title": "Psycho",
+      "creator": "Alfred Hitchcock",
+      "year": "1960",
+      "period": "Psychological thriller",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Psycho_%281960%29_theatrical_poster_%28retouched%29.jpg/960px-Psycho_%281960%29_theatrical_poster_%28retouched%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Psycho_(1960_film)"
+    },
+    {
+      "id": "spirited-away",
+      "title": "Spirited Away",
+      "creator": "Hayao Miyazaki",
+      "year": "2001",
+      "period": "Japanese animation",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Japanese_poster.png",
+      "wiki": "https://en.wikipedia.org/wiki/Spirited_Away"
+    },
+    {
+      "id": "pulp-fiction",
+      "title": "Pulp Fiction",
+      "creator": "Quentin Tarantino",
+      "year": "1994",
+      "period": "American independent",
+      "image": "https://upload.wikimedia.org/wikipedia/en/3/3b/Pulp_Fiction_%281994%29_poster.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Pulp_Fiction"
+    },
+    {
+      "id": "do-the-right-thing",
+      "title": "Do the Right Thing",
+      "creator": "Spike Lee",
+      "year": "1989",
+      "period": "American independent",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/Do_the_Right_Thing_poster.png",
+      "wiki": "https://en.wikipedia.org/wiki/Do_the_Right_Thing"
+    },
+    {
+      "id": "the-matrix",
+      "title": "The Matrix",
+      "creator": "The Wachowskis",
+      "year": "1999",
+      "period": "Science fiction",
+      "image": "https://upload.wikimedia.org/wikipedia/en/d/db/The_Matrix.png",
+      "wiki": "https://en.wikipedia.org/wiki/The_Matrix"
+    },
+    {
+      "id": "parasite",
+      "title": "Parasite",
+      "creator": "Bong Joon-ho",
+      "year": "2019",
+      "period": "Korean New Wave",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png",
+      "wiki": "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
+    }
+  ],
+  "game": [
+    {
+      "id": "super-mario-bros",
+      "title": "Super Mario Bros.",
+      "creator": "Nintendo (Shigeru Miyamoto)",
+      "year": "1985",
+      "period": "8-bit console era",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/03/Super_Mario_Bros._box.png",
+      "wiki": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+    },
+    {
+      "id": "tetris",
+      "title": "Tetris",
+      "creator": "Alexey Pajitnov",
+      "year": "1984",
+      "period": "Puzzle",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Tetris_on_Game_Boy.jpg/960px-Tetris_on_Game_Boy.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Tetris"
+    },
+    {
+      "id": "doom",
+      "title": "Doom",
+      "creator": "id Software",
+      "year": "1993",
+      "period": "First-person shooter",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/57/Doom_cover_art.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+    },
+    {
+      "id": "ocarina-of-time",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "creator": "Nintendo (Shigeru Miyamoto)",
+      "year": "1998",
+      "period": "3D action-adventure",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Legend_of_Zelda_Ocarina_of_Time.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time"
+    },
+    {
+      "id": "space-invaders",
+      "title": "Space Invaders",
+      "creator": "Tomohiro Nishikado (Taito)",
+      "year": "1978",
+      "period": "Arcade golden age",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/0f/Space_Invaders_flyer%2C_1978.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Space_Invaders"
+    },
+    {
+      "id": "portal",
+      "title": "Portal",
+      "creator": "Valve",
+      "year": "2007",
+      "period": "First-person puzzle",
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/9f/Portal_standalonebox.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Portal_(video_game)"
+    },
+    {
+      "id": "minecraft",
+      "title": "Minecraft",
+      "creator": "Markus Persson (Mojang)",
+      "year": "2011",
+      "period": "Sandbox survival",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Minecraft_Beta_1.8.1_%E2%80%93_Crafting_a_Wooden_Sword.png/960px-Minecraft_Beta_1.8.1_%E2%80%93_Crafting_a_Wooden_Sword.png",
+      "wiki": "https://en.wikipedia.org/wiki/Minecraft"
+    },
+    {
+      "id": "dark-souls",
+      "title": "Dark Souls",
+      "creator": "FromSoftware (Hidetaka Miyazaki)",
+      "year": "2011",
+      "period": "Action RPG",
+      "image": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dark_Souls_Cover_Art.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)"
+    }
+  ],
+  "internet": [
+    {
+      "id": "world-wide-web",
+      "title": "The World Wide Web",
+      "creator": "Tim Berners-Lee",
+      "year": "1989",
+      "period": "Dawn of the web",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/First_Web_Server.jpg/960px-First_Web_Server.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/World_Wide_Web"
+    },
+    {
+      "id": "emoticon",
+      "title": "The Emoticon :-)",
+      "creator": "Scott Fahlman",
+      "year": "1982",
+      "period": "Pre-web internet",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Smiley_Face_Emoticon.svg/960px-Smiley_Face_Emoticon.svg.png",
+      "wiki": "https://en.wikipedia.org/wiki/Emoticon"
+    },
+    {
+      "id": "me-at-the-zoo",
+      "title": "Me at the zoo",
+      "creator": "Jawed Karim",
+      "year": "2005",
+      "period": "Early YouTube",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Me_at_the_zoo.webm/250px--Me_at_the_zoo.webm.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Me_at_the_zoo"
+    },
+    {
+      "id": "rickrolling",
+      "title": "Rickrolling",
+      "creator": "4chan (song by Rick Astley)",
+      "year": "2007",
+      "period": "Forum-era meme culture",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f7/RickRoll.png",
+      "wiki": "https://en.wikipedia.org/wiki/Rickrolling"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Wikipedia",
+      "creator": "Jimmy Wales & Larry Sanger",
+      "year": "2001",
+      "period": "Open web",
+      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/960px-Wikipedia-logo-v2.svg.png",
+      "wiki": "https://en.wikipedia.org/wiki/Wikipedia"
+    },
+    {
+      "id": "doge",
+      "title": "Doge",
+      "creator": "Atsuko Sato's photo of Kabosu",
+      "year": "2013",
+      "period": "Social-media meme culture",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/5f/Original_Doge_meme.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Doge_(meme)"
+    },
+    {
+      "id": "nyan-cat",
+      "title": "Nyan Cat",
+      "creator": "Chris Torres",
+      "year": "2011",
+      "period": "Viral video era",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/ed/Nyan_cat_250px_frame.PNG",
+      "wiki": "https://en.wikipedia.org/wiki/Nyan_Cat"
+    },
+    {
+      "id": "the-dress",
+      "title": "The Dress",
+      "creator": "Cecilia Bleasdale (photograph)",
+      "year": "2015",
+      "period": "Social-media era",
+      "image": "https://upload.wikimedia.org/wikipedia/en/2/21/The_dress_blueblackwhitegold.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_dress"
+    }
+  ]
+}

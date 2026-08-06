@@ -23,11 +23,16 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        # one line per live channel; add new channels here as they launch
+        # one line per live channel; a failing channel doesn't block the others
         run: |
-          node scripts/generate.mjs classical
+          status=0
+          for ch in classical modern tech language; do
+            node scripts/generate.mjs "$ch" || status=1
+          done
+          exit $status
 
       - name: Commit and push
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

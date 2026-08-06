@@ -1,0 +1,58 @@
+/* Osmosis — shared site behavior: dateline, landing channel grid, service worker. */
+
+(function () {
+  // ---------- dateline ----------
+  const dateline = document.getElementById("dateline");
+  if (dateline) {
+    const now = new Date();
+    const date = now.toLocaleDateString("en-US", {
+      weekday: "long", year: "numeric", month: "long", day: "numeric",
+    });
+    // "Vol." counts months since launch (August 2026 = Vol. I); "No." counts days.
+    const vol = Math.max(1, (now.getFullYear() - 2026) * 12 + (now.getMonth() - 7) + 1);
+    const no = Math.max(1, Math.floor((now - new Date(2026, 7, 5)) / 86400000) + 1);
+    dateline.textContent = `Vol. ${toRoman(vol)}, No. ${no} · ${date}`;
+  }
+
+  function toRoman(n) {
+    const table = [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"],
+      [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
+    let out = "";
+    for (const [v, s] of table) while (n >= v) { out += s; n -= v; }
+    return out;
+  }
+
+  // ---------- landing page: channel directory ----------
+  const grid = document.getElementById("channel-grid");
+  if (grid) {
+    fetch("data/channels.json", { cache: "no-cache" })
+      .then((r) => r.json())
+      .then(({ channels }) => {
+        grid.innerHTML = "";
+        channels.forEach((ch, i) => {
+          const live = ch.status === "live";
+          const el = document.createElement(live ? "a" : "div");
+          el.className = `channel-row ${live ? "is-live" : "is-soon"}`;
+          if (live) el.href = `channel.html?c=${ch.id}`;
+          el.innerHTML = `
+            <span class="channel-no">${toRoman(i + 1)}.</span>
+            <div class="channel-main">
+              <h3>${ch.name}</h3>
+              <p class="channel-tagline">${ch.tagline}</p>
+              <p class="channel-desc">${ch.description}</p>
+            </div>
+            <span class="channel-status">${live ? "Published daily" : "Arriving soon"}</span>
+          `;
+          grid.appendChild(el);
+        });
+      })
+      .catch(() => {
+        grid.innerHTML = `<p class="loading">Couldn&rsquo;t load channels. If you opened this file directly, serve it instead: <code>python3 -m http.server</code></p>`;
+      });
+  }
+
+  // ---------- service worker (PWA) ----------
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
+})();

@@ -1,0 +1,12 @@
+{
+  "name": "Osmosis — five minutes a day, against the noise",
+  "short_name": "Osmosis",
+  "description": "One five-minute daily edition on something worth knowing.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#f7f3ea",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

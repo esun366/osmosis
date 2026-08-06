@@ -1,0 +1,71 @@
+{
+  "date": "2026-08-06",
+  "items": [
+    {
+      "category": "art",
+      "id": "the-night-watch",
+      "title": "The Night Watch",
+      "creator": "Rembrandt van Rijn",
+      "year": "1642",
+      "period": "Dutch Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/960px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Night_Watch",
+      "region": "Europe",
+      "era": "Baroque",
+      "essay": "The first thing the title gets wrong is the night. Rembrandt painted a militia company stepping out into daylight; more than a century of darkening varnish turned noon into midnight, and by the time anyone noticed, the nickname had stuck. The real title is a mouthful — Militia Company of District II under the Command of Captain Frans Banninck Cocq — and the real assignment was a group portrait, the corporate headshot of its day. Amsterdam's civic guardsmen paid roughly a hundred guilders apiece to appear, and convention promised tidy rows of faces, every subscriber getting his money's worth.\n\nRembrandt blew the convention apart. He painted an eruption instead: the captain mid-command, his lieutenant's spear foreshortened toward the viewer, a drummer, a barking dog, muskets being loaded and fired, and a small girl in gold with a dead chicken at her belt — its claws a visual pun on the Kloveniers, the arquebusiers' guild the company belonged to. Some members ended up half-hidden behind gestures and shadow, which is what happens when your portraitist decides your portrait should be a drama.\n\nIts later life has been just as unquiet. In 1715 the canvas was trimmed on all four sides to fit a wall in Amsterdam's town hall, and two figures on the left were lost; in 2021 the Rijksmuseum restored the missing edges digitally, training software on a seventeenth-century copy. It has been slashed by knives twice and sprayed with acid, and survived each attack. It hangs today at the end of a purpose-built gallery of honor, still mustering, still about to step over the frame."
+    },
+    {
+      "category": "music",
+      "id": "butterfly-lovers-violin-concerto",
+      "title": "Butterfly Lovers' Violin Concerto",
+      "creator": "He Zhanhao & Chen Gang",
+      "year": "1959",
+      "period": "Chinese romantic concerto",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Monument_to_Liang_Shanbo_and_Zhu_Yingtai_near_the_Tombe_di_Giulietta_in_Verona%2C_Italy.jpg/960px-Monument_to_Liang_Shanbo_and_Zhu_Yingtai_near_the_Tombe_di_Giulietta_in_Verona%2C_Italy.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Butterfly_Lovers%27_Violin_Concerto",
+      "region": "Asia",
+      "era": "Modern",
+      "essay": "In 1958 the Shanghai Conservatory pressed its students to write music that was national in style, and two of them took the assignment seriously enough to make history. He Zhanhao was a violinist who had toured the countryside playing Yue opera tunes to farmers who found Western repertoire alien; Chen Gang was a composition student with a gift for orchestration. Together they poured China's most famous folk legend into the most European of forms, the virtuoso violin concerto.\n\nThe legend supplies the plot. Zhu Yingtai disguises herself as a boy to attend school, falls in love with her classmate Liang Shanbo, and is promised by her father to another man. Liang dies of grief; on her wedding procession Zhu throws herself into his opened grave, and the two rise together as a pair of butterflies. The solo violin is Zhu, singing a love theme drawn from Shaoxing opera and sliding between notes the way an erhu does; a cello answers as Liang; the forced betrothal arrives as crashing brass, and the finale shimmers in muted strings as the lovers take wing. At the Shanghai premiere in May 1959 the soloist was Yu Lina, an eighteen-year-old conservatory student, and the applause refused to end.\n\nWithin a few years the concerto was condemned as bourgeois and silenced for the length of the Cultural Revolution, its composers denounced. It outlasted the ban comfortably. Today it is the most performed Chinese orchestral work in the world — proof that a violin can sing with a Chinese accent, and that everyone, everywhere, understands butterflies."
+    },
+    {
+      "category": "movie",
+      "id": "metropolis",
+      "title": "Metropolis",
+      "creator": "Fritz Lang",
+      "year": "1927",
+      "period": "German Expressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/thumb/9/97/Metropolis_%28German_three-sheet_poster%29.jpg/960px-Metropolis_%28German_three-sheet_poster%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)",
+      "region": "Europe",
+      "era": "Modern",
+      "essay": "Fritz Lang liked to tell how the idea arrived: standing on a ship's deck in October 1924, seeing the lit towers of Manhattan rise from the harbor like a promise and a threat. Like many of Lang's stories it was partly a performance — the film was already in development, its script by his wife Thea von Harbou — but the anecdote captures the ambition: to build, on a Berlin soundstage, a city no one had ever seen.\n\nThe building took 310 days and 60 nights of shooting. The skyline, with its crawling traffic and darting biplanes, was animated one frame at a time. To put living actors inside miniature sets, cameraman Eugen Schüfftan perfected a trick with mirrors: scrape away part of the silvering, and the lens sees performers through the clear glass standing inside a reflected model. The Schüfftan process entered the textbooks and was still in use half a century later. The human cost was less ingenious. Lang, a legendary tyrant on set, kept Brigitte Helm — in her screen debut, playing both the saintly Maria and her robot double — encased for days in a rigid costume that left her bruised, and made hundreds of children spend two weeks in pools of cold water for the flood sequence.\n\nAudiences in 1927 shrugged, the studio nearly collapsed, and distributors cut the film to pieces. Posterity reversed the verdict about as completely as it can be reversed: in 2001 Metropolis became the first film ever inscribed in UNESCO's Memory of the World register, the archive of documents — Gutenberg's Bible among them — that humanity has decided it cannot afford to lose."
+    },
+    {
+      "category": "novel",
+      "id": "one-hundred-years-of-solitude",
+      "title": "One Hundred Years of Solitude",
+      "creator": "Gabriel García Márquez",
+      "year": "1967",
+      "period": "Latin American Boom",
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a0/Cien_a%C3%B1os_de_soledad_%28book_cover%2C_1967%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+      "region": "Americas",
+      "era": "Modern",
+      "essay": "In 1965, Gabriel García Márquez was driving his family from Mexico City toward Acapulco when the first sentence of a novel arrived in his head, whole. He turned the car around, went home, and wrote for eighteen months while his wife Mercedes pawned household belongings and negotiated credit with the butcher. When the manuscript was done they could not afford the postage to the publisher in Buenos Aires, so they mailed half — by most tellings, the wrong half. The publisher read it and sent money for the rest.\n\nThe sentence was worth the trouble: \"Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon when his father took him to discover ice.\" Three tenses fold into one line — a future remembering a past — and the whole book works that way. Six generations of Buendías rise and fall in Macondo, a town built from the author's memories of Aracataca, Colombia, where a girl ascends to heaven while folding sheets and a rain lasts four years, eleven months, and two days, all reported in the unblinking deadpan of a notary. The style acquired a name, magical realism, and a thousand imitators. The novel's most brutal episode — soldiers machine-gunning striking banana workers, the massacre then erased from official memory — is the least invented; it happened near Aracataca in 1928.\n\nPublished in 1967, the first printing sold out within weeks. Pablo Neruda called the book the greatest revelation in Spanish since Don Quixote; the Nobel committee concurred in 1982."
+    },
+    {
+      "category": "poem",
+      "id": "the-road-not-taken",
+      "title": "The Road Not Taken",
+      "creator": "Robert Frost",
+      "year": "1915",
+      "period": "American modern",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Robert_Frost_NYWTS_4.jpg/960px-Robert_Frost_NYWTS_4.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Road_Not_Taken",
+      "region": "Americas",
+      "era": "Modern",
+      "excerpt": "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both\nAnd be one traveler, long I stood\nAnd looked down one as far as I could\nTo where it bent in the undergrowth;\n\nI shall be telling this with a sigh\nSomewhere ages and ages hence:\nTwo roads diverged in a wood, and I—\nI took the one less traveled by,\nAnd that has made all the difference.",
+      "essay": "The most famous line in American poetry is the punch line of a private joke. Before the First World War, Robert Frost lived in England and took long botanizing walks through the Gloucestershire countryside with the poet Edward Thomas, who could never choose a path without regretting it afterward, sighing over what the other way might have offered. Frost wrote \"The Road Not Taken\" as a gentle tease and mailed it to him in 1915. Thomas missed the joke. So has nearly everyone since.\n\nRead the poem rather than the poster version and the prank sits in plain sight. The two roads are not different: one looks grassier, but the speaker admits that passing feet had worn them \"really about the same,\" and that both \"equally lay / In leaves no step had trodden black.\" The famous sigh belongs to an imagined future self — \"ages and ages hence\" — who will claim the road was \"less traveled by\" and that the choice \"made all the difference.\" Frost is not toasting rugged individualism; he is smiling at the stories we tell about our choices once they are safely behind us. \"You have to be careful of that one,\" he warned an audience. \"It's a tricky poem — very tricky.\"\n\nThe joke found a dark ending. Thomas, needled in part by the poem into proving himself, enlisted in the British Army that July. He was killed at Arras on Easter Monday, 1917. The poem he provoked went on to become the most beloved — and most misread — poem in American literature."
+    }
+  ]
+}

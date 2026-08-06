@@ -7,7 +7,9 @@
       "year": "c. 1665",
       "period": "Dutch Golden Age",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/960px-1665_Girl_with_a_Pearl_Earring.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+      "wiki": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring",
+      "region": "Europe",
+      "era": "Baroque"
     },
     {
       "id": "the-starry-night",
@@ -16,7 +18,9 @@
       "year": "1889",
       "period": "Post-Impressionism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/960px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Starry_Night"
+      "wiki": "https://en.wikipedia.org/wiki/The_Starry_Night",
+      "region": "Europe",
+      "era": "Victorian"
     },
     {
       "id": "the-great-wave",
@@ -25,7 +29,9 @@
       "year": "c. 1831",
       "period": "Edo-period ukiyo-e",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/960px-Tsunami_by_hokusai_19th_century.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+      "wiki": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+      "region": "Asia",
+      "era": "Romantic"
     },
     {
       "id": "las-meninas",
@@ -34,7 +40,9 @@
       "year": "1656",
       "period": "Spanish Baroque",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/960px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Las_Meninas"
+      "wiki": "https://en.wikipedia.org/wiki/Las_Meninas",
+      "region": "Europe",
+      "era": "Baroque"
     },
     {
       "id": "the-birth-of-venus",
@@ -43,7 +51,9 @@
       "year": "c. 1486",
       "period": "Italian Renaissance",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/960px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+      "wiki": "https://en.wikipedia.org/wiki/The_Birth_of_Venus",
+      "region": "Europe",
+      "era": "Renaissance & Before"
     },
     {
       "id": "liberty-leading-the-people",
@@ -52,7 +62,9 @@
       "year": "1830",
       "period": "French Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/960px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+      "wiki": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People",
+      "region": "Europe",
+      "era": "Romantic"
     },
     {
       "id": "the-kiss",
@@ -61,7 +73,9 @@
       "year": "1908",
       "period": "Vienna Secession",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/960px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)"
+      "wiki": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)",
+      "region": "Europe",
+      "era": "Victorian"
     },
     {
       "id": "the-night-watch",
@@ -70,7 +84,53 @@
       "year": "1642",
       "period": "Dutch Golden Age",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/960px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Night_Watch"
+      "wiki": "https://en.wikipedia.org/wiki/The_Night_Watch",
+      "region": "Europe",
+      "era": "Baroque"
+    },
+    {
+      "id": "along-the-river-during-the-qingming-festival",
+      "title": "Along the River During the Qingming Festival",
+      "creator": "Zhang Zeduan",
+      "year": "early 12th century",
+      "period": "Northern Song handscroll",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Bianjing_city_gate.JPG/960px-Bianjing_city_gate.JPG",
+      "wiki": "https://en.wikipedia.org/wiki/Along_the_River_During_the_Qingming_Festival",
+      "region": "Asia",
+      "era": "Renaissance & Before"
+    },
+    {
+      "id": "the-two-fridas",
+      "title": "The Two Fridas",
+      "creator": "Frida Kahlo",
+      "year": "1939",
+      "period": "Mexican modernism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/f/f9/The_Two_Fridas.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Two_Fridas",
+      "region": "Americas",
+      "era": "Modern"
+    },
+    {
+      "id": "the-court-of-gayumars",
+      "title": "The Court of Gayumars",
+      "creator": "Sultan Muhammad",
+      "year": "c. 1522–1525",
+      "period": "Safavid Persian miniature",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/The_Court_of_Gayumars.jpg/960px-The_Court_of_Gayumars.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp",
+      "region": "Middle East",
+      "era": "Renaissance & Before"
+    },
+    {
+      "id": "benin-ivory-mask",
+      "title": "Queen Mother Pendant Mask (Idia)",
+      "creator": "Edo artist, Kingdom of Benin",
+      "year": "early 16th century",
+      "period": "Benin court art",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg/960px-Queen_Mother_Pendant_Mask-_Iyoba_MET_DP231460.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Benin_ivory_mask",
+      "region": "Africa",
+      "era": "Renaissance & Before"
     }
   ],
   "music": [
@@ -81,7 +141,9 @@
       "year": "1812",
       "period": "Late Classical / early Romantic",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg/960px-Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Symphony_No._7_(Beethoven)"
+      "wiki": "https://en.wikipedia.org/wiki/Symphony_No._7_(Beethoven)",
+      "region": "Europe",
+      "era": "Romantic"
     },
     {
       "id": "bach-cello-suite-1-prelude",
@@ -90,7 +152,9 @@
       "year": "c. 1720",
       "period": "Baroque",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/960px-Johann_Sebastian_Bach.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Cello_Suites_(Bach)"
+      "wiki": "https://en.wikipedia.org/wiki/Cello_Suites_(Bach)",
+      "region": "Europe",
+      "era": "Enlightenment"
     },
     {
       "id": "vivaldi-winter",
@@ -99,7 +163,9 @@
       "year": "1725",
       "period": "Baroque",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Vivaldi.jpg/960px-Vivaldi.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)"
+      "wiki": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+      "region": "Europe",
+      "era": "Enlightenment"
     },
     {
       "id": "chopin-nocturne-op9-no2",
@@ -108,7 +174,9 @@
       "year": "1832",
       "period": "Romantic",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Frederic_Chopin_photo.jpeg/960px-Frederic_Chopin_photo.jpeg",
-      "wiki": "https://en.wikipedia.org/wiki/Nocturnes,_Op._9_(Chopin)"
+      "wiki": "https://en.wikipedia.org/wiki/Nocturnes,_Op._9_(Chopin)",
+      "region": "Europe",
+      "era": "Romantic"
     },
     {
       "id": "mozart-lacrimosa",
@@ -117,7 +185,9 @@
       "year": "1791",
       "period": "Classical",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg/960px-The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Requiem_(Mozart)"
+      "wiki": "https://en.wikipedia.org/wiki/Requiem_(Mozart)",
+      "region": "Europe",
+      "era": "Enlightenment"
     },
     {
       "id": "debussy-clair-de-lune",
@@ -126,7 +196,9 @@
       "year": "1905",
       "period": "Impressionism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Claude_Debussy_by_Atelier_Nadar.jpg/960px-Claude_Debussy_by_Atelier_Nadar.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Suite_bergamasque"
+      "wiki": "https://en.wikipedia.org/wiki/Suite_bergamasque",
+      "region": "Europe",
+      "era": "Victorian"
     },
     {
       "id": "tchaikovsky-swan-lake",
@@ -135,7 +207,9 @@
       "year": "1876",
       "period": "Romantic",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg/960px-Tchaikovsky_by_Reutlinger_%28cropped%29.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Swan_Lake"
+      "wiki": "https://en.wikipedia.org/wiki/Swan_Lake",
+      "region": "Europe",
+      "era": "Victorian"
     },
     {
       "id": "dvorak-new-world-largo",
@@ -144,7 +218,53 @@
       "year": "1893",
       "period": "Romantic",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Dvorak.jpg/960px-Dvorak.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k)"
+      "wiki": "https://en.wikipedia.org/wiki/Symphony_No._9_(Dvo%C5%99%C3%A1k)",
+      "region": "Europe",
+      "era": "Victorian"
+    },
+    {
+      "id": "stravinsky-rite-of-spring",
+      "title": "The Rite of Spring",
+      "creator": "Igor Stravinsky",
+      "year": "1913",
+      "period": "Modernist ballet",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Roerich_Rite_of_Spring.jpg/960px-Roerich_Rite_of_Spring.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Rite_of_Spring",
+      "region": "Europe",
+      "era": "Modern"
+    },
+    {
+      "id": "gershwin-rhapsody-in-blue",
+      "title": "Rhapsody in Blue",
+      "creator": "George Gershwin",
+      "year": "1924",
+      "period": "Jazz Age concert music",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Rhapsody_in_Blue_cover.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Rhapsody_in_Blue",
+      "region": "Americas",
+      "era": "Modern"
+    },
+    {
+      "id": "butterfly-lovers-violin-concerto",
+      "title": "Butterfly Lovers' Violin Concerto",
+      "creator": "He Zhanhao & Chen Gang",
+      "year": "1959",
+      "period": "Chinese romantic concerto",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Monument_to_Liang_Shanbo_and_Zhu_Yingtai_near_the_Tombe_di_Giulietta_in_Verona%2C_Italy.jpg/960px-Monument_to_Liang_Shanbo_and_Zhu_Yingtai_near_the_Tombe_di_Giulietta_in_Verona%2C_Italy.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Butterfly_Lovers%27_Violin_Concerto",
+      "region": "Asia",
+      "era": "Modern"
+    },
+    {
+      "id": "villa-lobos-bachianas-5",
+      "title": "Bachianas Brasileiras No. 5, Aria (Cantilena)",
+      "creator": "Heitor Villa-Lobos",
+      "year": "1938",
+      "period": "Brazilian modernism",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Heitor_Vila-Lobos_%28c._1922%29part.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Bachianas_brasileiras",
+      "region": "Americas",
+      "era": "Modern"
     }
   ],
   "movie": [
@@ -155,7 +275,9 @@
       "year": "1927",
       "period": "German Expressionism",
       "image": "https://upload.wikimedia.org/wikipedia/en/thumb/9/97/Metropolis_%28German_three-sheet_poster%29.jpg/960px-Metropolis_%28German_three-sheet_poster%29.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+      "wiki": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)",
+      "region": "Europe",
+      "era": "Modern"
     },
     {
       "id": "modern-times",
@@ -164,7 +286,9 @@
       "year": "1936",
       "period": "Silent-era comedy",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Modern_Times_poster.jpg/960px-Modern_Times_poster.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Modern_Times_(film)"
+      "wiki": "https://en.wikipedia.org/wiki/Modern_Times_(film)",
+      "region": "Americas",
+      "era": "Modern"
     },
     {
       "id": "casablanca",
@@ -173,7 +297,9 @@
       "year": "1942",
       "period": "Hollywood Golden Age",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/CasablancaPoster-Gold.jpg/960px-CasablancaPoster-Gold.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Casablanca_(film)"
+      "wiki": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+      "region": "Americas",
+      "era": "Modern"
     },
     {
       "id": "citizen-kane",
@@ -182,7 +308,9 @@
       "year": "1941",
       "period": "Hollywood Golden Age",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg/960px-Citizen_Kane_poster%2C_1941_%28Style_B%2C_unrestored%29.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Citizen_Kane"
+      "wiki": "https://en.wikipedia.org/wiki/Citizen_Kane",
+      "region": "Americas",
+      "era": "Modern"
     },
     {
       "id": "the-general",
@@ -191,7 +319,9 @@
       "year": "1926",
       "period": "Silent era",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/960px-The_General_%281926%29_-_Movie_Poster_2.png",
-      "wiki": "https://en.wikipedia.org/wiki/The_General_(1926_film)"
+      "wiki": "https://en.wikipedia.org/wiki/The_General_(1926_film)",
+      "region": "Americas",
+      "era": "Modern"
     },
     {
       "id": "nosferatu",
@@ -200,7 +330,9 @@
       "year": "1922",
       "period": "German Expressionism",
       "image": "https://upload.wikimedia.org/wikipedia/en/thumb/9/90/Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg/960px-Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Nosferatu"
+      "wiki": "https://en.wikipedia.org/wiki/Nosferatu",
+      "region": "Europe",
+      "era": "Modern"
     },
     {
       "id": "seven-samurai",
@@ -209,7 +341,9 @@
       "year": "1954",
       "period": "Japanese Golden Age",
       "image": "https://upload.wikimedia.org/wikipedia/en/c/c8/Seven_Samurai_Poster.png",
-      "wiki": "https://en.wikipedia.org/wiki/Seven_Samurai"
+      "wiki": "https://en.wikipedia.org/wiki/Seven_Samurai",
+      "region": "Asia",
+      "era": "Modern"
     },
     {
       "id": "the-wizard-of-oz",
@@ -218,7 +352,53 @@
       "year": "1939",
       "period": "Hollywood Golden Age",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wizard_of_oz_movie_poster.jpg/960px-Wizard_of_oz_movie_poster.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)"
+      "wiki": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)",
+      "region": "Americas",
+      "era": "Modern"
+    },
+    {
+      "id": "bicycle-thieves",
+      "title": "Bicycle Thieves",
+      "creator": "Vittorio De Sica",
+      "year": "1948",
+      "period": "Italian neorealism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/2/20/Ladri3.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Bicycle_Thieves",
+      "region": "Europe",
+      "era": "Modern"
+    },
+    {
+      "id": "tokyo-story",
+      "title": "Tokyo Story",
+      "creator": "Yasujirō Ozu",
+      "year": "1953",
+      "period": "Japanese Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Tokyo_monogatari_poster.jpg/960px-Tokyo_monogatari_poster.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Tokyo_Story",
+      "region": "Asia",
+      "era": "Modern"
+    },
+    {
+      "id": "pather-panchali",
+      "title": "Pather Panchali",
+      "creator": "Satyajit Ray",
+      "year": "1955",
+      "period": "Bengali realism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/7/77/Pather_panchali_poster_in_color_1.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Pather_Panchali",
+      "region": "Asia",
+      "era": "Modern"
+    },
+    {
+      "id": "cairo-station",
+      "title": "Cairo Station",
+      "creator": "Youssef Chahine",
+      "year": "1958",
+      "period": "Egyptian realism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/4/47/Irongateposter.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Cairo_Station",
+      "region": "Middle East",
+      "era": "Modern"
     }
   ],
   "novel": [
@@ -229,7 +409,9 @@
       "year": "1813",
       "period": "Regency England",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/PrideAndPrejudiceTitlePage.jpg/960px-PrideAndPrejudiceTitlePage.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+      "wiki": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+      "region": "Europe",
+      "era": "Romantic"
     },
     {
       "id": "moby-dick",
@@ -238,7 +420,9 @@
       "year": "1851",
       "period": "American Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Moby-Dick_FE_title_page.jpg/960px-Moby-Dick_FE_title_page.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Moby-Dick"
+      "wiki": "https://en.wikipedia.org/wiki/Moby-Dick",
+      "region": "Americas",
+      "era": "Romantic"
     },
     {
       "id": "crime-and-punishment",
@@ -247,7 +431,9 @@
       "year": "1866",
       "period": "Russian realism",
       "image": "https://upload.wikimedia.org/wikipedia/en/4/4b/Crimeandpunishmentcover.png",
-      "wiki": "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+      "wiki": "https://en.wikipedia.org/wiki/Crime_and_Punishment",
+      "region": "Europe",
+      "era": "Victorian"
     },
     {
       "id": "frankenstein",
@@ -256,7 +442,9 @@
       "year": "1818",
       "period": "Gothic Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Christie%27s_auction_scan_of_Frankenstein_1818.jpg/960px-Christie%27s_auction_scan_of_Frankenstein_1818.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Frankenstein"
+      "wiki": "https://en.wikipedia.org/wiki/Frankenstein",
+      "region": "Europe",
+      "era": "Romantic"
     },
     {
       "id": "don-quixote",
@@ -265,7 +453,9 @@
       "year": "1605",
       "period": "Spanish Golden Age",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Title_page_first_edition_Don_Quijote.jpg/960px-Title_page_first_edition_Don_Quijote.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Don_Quixote"
+      "wiki": "https://en.wikipedia.org/wiki/Don_Quixote",
+      "region": "Europe",
+      "era": "Baroque"
     },
     {
       "id": "jane-eyre",
@@ -274,7 +464,9 @@
       "year": "1847",
       "period": "Victorian",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Jane_Eyre_title_page.jpg/960px-Jane_Eyre_title_page.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Jane_Eyre"
+      "wiki": "https://en.wikipedia.org/wiki/Jane_Eyre",
+      "region": "Europe",
+      "era": "Romantic"
     },
     {
       "id": "the-picture-of-dorian-gray",
@@ -283,7 +475,9 @@
       "year": "1890",
       "period": "Aestheticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Lippincott_doriangray.jpg/960px-Lippincott_doriangray.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray"
+      "wiki": "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray",
+      "region": "Europe",
+      "era": "Victorian"
     },
     {
       "id": "great-expectations",
@@ -292,7 +486,53 @@
       "year": "1861",
       "period": "Victorian",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Greatexpectations_vol1.jpg/960px-Greatexpectations_vol1.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Great_Expectations"
+      "wiki": "https://en.wikipedia.org/wiki/Great_Expectations",
+      "region": "Europe",
+      "era": "Victorian"
+    },
+    {
+      "id": "one-hundred-years-of-solitude",
+      "title": "One Hundred Years of Solitude",
+      "creator": "Gabriel García Márquez",
+      "year": "1967",
+      "period": "Latin American Boom",
+      "image": "https://upload.wikimedia.org/wikipedia/en/a/a0/Cien_a%C3%B1os_de_soledad_%28book_cover%2C_1967%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude",
+      "region": "Americas",
+      "era": "Modern"
+    },
+    {
+      "id": "the-tale-of-genji",
+      "title": "The Tale of Genji",
+      "creator": "Murasaki Shikibu",
+      "year": "c. 1010",
+      "period": "Heian court literature",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Genji_emaki_01003_002.jpg/960px-Genji_emaki_01003_002.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/The_Tale_of_Genji",
+      "region": "Asia",
+      "era": "Renaissance & Before"
+    },
+    {
+      "id": "things-fall-apart",
+      "title": "Things Fall Apart",
+      "creator": "Chinua Achebe",
+      "year": "1958",
+      "period": "Modern African literature",
+      "image": "https://upload.wikimedia.org/wikipedia/en/6/65/ThingsFallApart.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Things_Fall_Apart",
+      "region": "Africa",
+      "era": "Modern"
+    },
+    {
+      "id": "one-thousand-and-one-nights",
+      "title": "One Thousand and One Nights",
+      "creator": "Anonymous, compiled across the Islamic world",
+      "year": "9th–14th century",
+      "period": "Islamic Golden Age",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/William-Strang-Sindbad-AliBaba-titlepage.JPG",
+      "wiki": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+      "region": "Middle East",
+      "era": "Renaissance & Before"
     }
   ],
   "poem": [
@@ -303,7 +543,10 @@
       "year": "1818",
       "period": "English Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Percy_Bysshe_Shelley_by_Alfred_Clint.jpg/960px-Percy_Bysshe_Shelley_by_Alfred_Clint.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Ozymandias"
+      "wiki": "https://en.wikipedia.org/wiki/Ozymandias",
+      "region": "Europe",
+      "era": "Romantic",
+      "excerpt": "I met a traveller from an antique land,\nWho said—“Two vast and trunkless legs of stone\nStand in the desert. . . . Near them, on the sand,\nHalf sunk a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command,\nTell that its sculptor well those passions read\nWhich yet survive, stamped on these lifeless things,\nThe hand that mocked them, and the heart that fed;\nAnd on the pedestal, these words appear:\nMy name is Ozymandias, King of Kings;\nLook on my Works, ye Mighty, and despair!\nNothing beside remains. Round the decay\nOf that colossal Wreck, boundless and bare\nThe lone and level sands stretch far away.”"
     },
     {
       "id": "the-road-not-taken",
@@ -312,7 +555,10 @@
       "year": "1915",
       "period": "American modern",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Robert_Frost_NYWTS_4.jpg/960px-Robert_Frost_NYWTS_4.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Road_Not_Taken"
+      "wiki": "https://en.wikipedia.org/wiki/The_Road_Not_Taken",
+      "region": "Americas",
+      "era": "Modern",
+      "excerpt": "Two roads diverged in a yellow wood,\nAnd sorry I could not travel both\nAnd be one traveler, long I stood\nAnd looked down one as far as I could\nTo where it bent in the undergrowth;\n\nI shall be telling this with a sigh\nSomewhere ages and ages hence:\nTwo roads diverged in a wood, and I—\nI took the one less traveled by,\nAnd that has made all the difference."
     },
     {
       "id": "sonnet-18",
@@ -321,7 +567,10 @@
       "year": "1609",
       "period": "Elizabethan",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/960px-William_Shakespeare_by_John_Taylor%2C_edited.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Sonnet_18"
+      "wiki": "https://en.wikipedia.org/wiki/Sonnet_18",
+      "region": "Europe",
+      "era": "Baroque",
+      "excerpt": "Shall I compare thee to a summer’s day?\nThou art more lovely and more temperate:\nRough winds do shake the darling buds of May,\nAnd summer’s lease hath all too short a date;\nSometime too hot the eye of heaven shines,\nAnd often is his gold complexion dimm’d;\nAnd every fair from fair sometime declines,\nBy chance or nature’s changing course untrimm’d;\nBut thy eternal summer shall not fade,\nNor lose possession of that fair thou ow’st;\nNor shall death brag thou wander’st in his shade,\nWhen in eternal lines to time thou grow’st:\nSo long as men can breathe or eyes can see,\nSo long lives this, and this gives life to thee."
     },
     {
       "id": "the-raven",
@@ -330,7 +579,10 @@
       "year": "1845",
       "period": "American Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg/960px-Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Raven"
+      "wiki": "https://en.wikipedia.org/wiki/The_Raven",
+      "region": "Americas",
+      "era": "Romantic",
+      "excerpt": "Once upon a midnight dreary, while I pondered, weak and weary,\nOver many a quaint and curious volume of forgotten lore—\nWhile I nodded, nearly napping, suddenly there came a tapping,\nAs of some one gently rapping, rapping at my chamber door.\n“’Tis some visitor,” I muttered, “tapping at my chamber door—\nOnly this and nothing more.”\n\nAnd the Raven, never flitting, still is sitting, still is sitting\nOn the pallid bust of Pallas just above my chamber door;\nAnd his eyes have all the seeming of a demon’s that is dreaming,\nAnd the lamp-light o’er him streaming throws his shadow on the floor;\nAnd my soul from out that shadow that lies floating on the floor\nShall be lifted—nevermore!"
     },
     {
       "id": "ode-on-a-grecian-urn",
@@ -339,7 +591,10 @@
       "year": "1819",
       "period": "English Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/John_Keats_by_William_Hilton_circa_1822_02.jpg/960px-John_Keats_by_William_Hilton_circa_1822_02.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/Ode_on_a_Grecian_Urn"
+      "wiki": "https://en.wikipedia.org/wiki/Ode_on_a_Grecian_Urn",
+      "region": "Europe",
+      "era": "Romantic",
+      "excerpt": "O Attic shape! Fair attitude! with brede\nOf marble men and maidens overwrought,\nWith forest branches and the trodden weed;\nThou, silent form, dost tease us out of thought\nAs doth eternity: Cold Pastoral!\nWhen old age shall this generation waste,\nThou shalt remain, in midst of other woe\nThan ours, a friend to man, to whom thou say’st,\n“Beauty is truth, truth beauty,—that is all\nYe know on earth, and all ye need to know.”"
     },
     {
       "id": "hope-is-the-thing-with-feathers",
@@ -348,7 +603,10 @@
       "year": "c. 1861",
       "period": "American lyric",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Black-white_photograph_of_Emily_Dickinson2.png/960px-Black-white_photograph_of_Emily_Dickinson2.png",
-      "wiki": "https://en.wikipedia.org/wiki/%22Hope%22_is_the_thing_with_feathers"
+      "wiki": "https://en.wikipedia.org/wiki/%22Hope%22_is_the_thing_with_feathers",
+      "region": "Americas",
+      "era": "Victorian",
+      "excerpt": "“Hope” is the thing with feathers—\nThat perches in the soul—\nAnd sings the tune without the words—\nAnd never stops—at all—\n\nAnd sweetest—in the Gale—is heard—\nAnd sore must be the storm—\nThat could abash the little Bird\nThat kept so many warm—\n\nI’ve heard it in the chillest land—\nAnd on the strangest Sea—\nYet—never—in Extremity,\nIt asked a crumb—of me."
     },
     {
       "id": "the-tyger",
@@ -357,7 +615,10 @@
       "year": "1794",
       "period": "English Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/William_Blake_by_Thomas_Phillips.jpg/960px-William_Blake_by_Thomas_Phillips.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/The_Tyger"
+      "wiki": "https://en.wikipedia.org/wiki/The_Tyger",
+      "region": "Europe",
+      "era": "Enlightenment",
+      "excerpt": "Tyger Tyger, burning bright,\nIn the forests of the night;\nWhat immortal hand or eye,\nCould frame thy fearful symmetry?\n\nWhen the stars threw down their spears\nAnd water’d heaven with their tears:\nDid he smile his work to see?\nDid he who made the Lamb make thee?\n\nTyger Tyger burning bright,\nIn the forests of the night:\nWhat immortal hand or eye,\nDare frame thy fearful symmetry?"
     },
     {
       "id": "daffodils",
@@ -366,7 +627,58 @@
       "year": "1807",
       "period": "English Romanticism",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg/960px-Wordsworth_on_Helvellyn_by_Benjamin_Robert_Haydon.jpg",
-      "wiki": "https://en.wikipedia.org/wiki/I_Wandered_Lonely_as_a_Cloud"
+      "wiki": "https://en.wikipedia.org/wiki/I_Wandered_Lonely_as_a_Cloud",
+      "region": "Europe",
+      "era": "Romantic",
+      "excerpt": "I wandered lonely as a cloud\nThat floats on high o’er vales and hills,\nWhen all at once I saw a crowd,\nA host, of golden daffodils;\nBeside the lake, beneath the trees,\nFluttering and dancing in the breeze.\n\nFor oft, when on my couch I lie\nIn vacant or in pensive mood,\nThey flash upon that inward eye\nWhich is the bliss of solitude;\nAnd then my heart with pleasure fills,\nAnd dances with the daffodils."
+    },
+    {
+      "id": "rumi-song-of-the-reed",
+      "title": "The Song of the Reed (opening of the Masnavi)",
+      "creator": "Rumi",
+      "year": "c. 1262",
+      "period": "Persian Sufi poetry",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Masnavi",
+      "region": "Middle East",
+      "era": "Renaissance & Before",
+      "excerpt": "Listen to the reed, how it tells a tale,\ncomplaining of separations:\nEver since I was cut from the reed bed,\nmen and women have wept at my cry.\nI want a breast torn open by parting,\nso that I may speak the pain of longing.\nWhoever is left far from his source\nlongs for the day of return.\n\n(literal prose translation from the Persian)"
+    },
+    {
+      "id": "basho-old-pond",
+      "title": "The Old Pond (furu ike ya)",
+      "creator": "Matsuo Bashō",
+      "year": "1686",
+      "period": "Edo-period haiku",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Basho_by_Morikawa_Kyoriku_%281656-1715%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Matsuo_Bash%C5%8D",
+      "region": "Asia",
+      "era": "Baroque",
+      "excerpt": "furu ike ya\nkawazu tobikomu\nmizu no oto\n\nAn old pond—\na frog leaps in:\nthe sound of water.\n\n(literal translation from the Japanese)"
+    },
+    {
+      "id": "li-bai-quiet-night-thought",
+      "title": "Quiet Night Thought",
+      "creator": "Li Bai",
+      "year": "c. 726",
+      "period": "Tang dynasty",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/LiBai.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Quiet_Night_Thought",
+      "region": "Asia",
+      "era": "Renaissance & Before",
+      "excerpt": "Before my bed, bright moonlight—\nI take it for frost on the ground.\nI raise my head and watch the bright moon,\nlower it, and think of my old home.\n\n(literal translation from the Chinese)"
+    },
+    {
+      "id": "tagore-where-the-mind-is-without-fear",
+      "title": "Where the Mind Is Without Fear (Gitanjali 35)",
+      "creator": "Rabindranath Tagore",
+      "year": "1910",
+      "period": "Bengali Renaissance",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/1926_Rabindrath_Tagore.jpg/960px-1926_Rabindrath_Tagore.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Gitanjali",
+      "region": "Asia",
+      "era": "Victorian",
+      "excerpt": "Where the mind is without fear and the head is held high;\nWhere knowledge is free;\nWhere the world has not been broken up into fragments by narrow domestic walls;\nWhere words come out from the depth of truth;\nWhere tireless striving stretches its arms towards perfection;\nWhere the clear stream of reason has not lost its way into the dreary desert sand of dead habit;\nWhere the mind is led forward by thee into ever-widening thought and action—\nInto that heaven of freedom, my Father, let my country awake.\n\n(the poet’s own English translation, 1912)"
     }
   ]
 }

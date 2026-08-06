@@ -21,23 +21,56 @@
     {
       "id": "modern",
       "name": "Modern",
-      "status": "soon",
+      "status": "live",
       "tagline": "The new canon, decoded",
-      "description": "Older generations struggle to read newer art just as much as the reverse. Street art, sampling, video games, internet culture — the same five-minute treatment."
+      "description": "Older generations struggle to read newer art just as much as the reverse. Street art, sampling, video games, internet culture — the same five-minute treatment.",
+      "hero": {
+        "title": "The new canon,<br>decoded.",
+        "sub": "Street art, sampling, games, films, and internet culture — five works a day, explained with the same care the old masters get."
+      },
+      "categories": [
+        { "key": "art", "label": "Contemporary Art", "noun": "work of contemporary or street art", "offset": 0 },
+        { "key": "music", "label": "Modern Music", "noun": "landmark modern song or album", "offset": 2 },
+        { "key": "film", "label": "Modern Film", "noun": "modern classic film", "offset": 4 },
+        { "key": "game", "label": "Video Game", "noun": "landmark video game", "offset": 1 },
+        { "key": "internet", "label": "Internet Culture", "noun": "defining artifact of internet culture", "offset": 3 }
+      ]
     },
     {
       "id": "tech",
       "name": "Tech",
-      "status": "soon",
-      "tagline": "What actually mattered this week",
-      "description": "One idea, one breakthrough, one company, one paper, one tool — signal only, no hype cycle."
+      "status": "live",
+      "tagline": "The ideas that built your world",
+      "description": "One idea, one breakthrough, one company, one paper, one tool — the permanent canon of technology, not the hype cycle.",
+      "hero": {
+        "title": "How the digital<br>world was built.",
+        "sub": "One idea, one breakthrough, one company, one paper, one tool — the permanent canon of technology, five minutes at a time."
+      },
+      "categories": [
+        { "key": "idea", "label": "Big Idea", "noun": "foundational idea in computing and technology", "offset": 0 },
+        { "key": "breakthrough", "label": "Breakthrough", "noun": "technological breakthrough", "offset": 2 },
+        { "key": "company", "label": "Company", "noun": "company or laboratory that shaped technology", "offset": 4 },
+        { "key": "paper", "label": "Paper", "noun": "landmark research paper", "offset": 1 },
+        { "key": "tool", "label": "Tool", "noun": "tool or technology practitioners still rely on", "offset": 3 }
+      ]
     },
     {
       "id": "language",
       "name": "Language",
-      "status": "soon",
-      "tagline": "A language, absorbed daily",
-      "description": "A phrase, a pattern, a piece of culture — five minutes a day toward actually understanding another language."
+      "status": "live",
+      "tagline": "Languages, absorbed daily",
+      "description": "A phrase worth borrowing, an untranslatable word, a pattern in how language works, a root hiding inside English, a piece of culture carried by speech.",
+      "hero": {
+        "title": "Say something<br>new every day.",
+        "sub": "A phrase worth borrowing, an untranslatable word, a pattern in how language works, a root hiding inside English — five minutes a day inside how humans talk."
+      },
+      "categories": [
+        { "key": "phrase", "label": "Phrase", "noun": "everyday phrase from another language", "offset": 0 },
+        { "key": "word", "label": "Untranslatable Word", "noun": "untranslatable word", "offset": 2 },
+        { "key": "pattern", "label": "How Language Works", "noun": "linguistic pattern or concept", "offset": 4 },
+        { "key": "roots", "label": "Word Origins", "noun": "etymology of a common English word", "offset": 1 },
+        { "key": "culture", "label": "Language & Culture", "noun": "piece of culture carried by language", "offset": 3 }
+      ]
     }
   ]
 }

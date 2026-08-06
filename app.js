@@ -23,6 +23,12 @@ async function loadChannel() {
   document.getElementById("channel-name").textContent = `${channel.name} · a daily collection`;
   document.getElementById("channel-title").innerHTML = channel.hero?.title || channel.name;
   document.getElementById("channel-sub").textContent = channel.hero?.sub || channel.description || "";
+
+  const archiveUrl = `archive.html?c=${channel.id}`;
+  const navArchive = document.getElementById("nav-archive");
+  const archiveLink = document.getElementById("archive-link");
+  if (navArchive) { navArchive.href = archiveUrl; navArchive.hidden = false; }
+  if (archiveLink) { archiveLink.href = archiveUrl; archiveLink.hidden = false; }
 }
 
 async function loadIndex() {
@@ -86,23 +92,28 @@ function renderEdition() {
       .map((p) => `<p>${escapeHtml(p)}</p>`)
       .join("");
 
+    const byline = [item.creator, item.year].filter(Boolean).join(", ");
+    const figureHtml = item.image
+      ? `<figure class="piece-figure">
+           <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy"
+                onerror="this.closest('figure').style.display='none'">
+         </figure>`
+      : "";
+
     el.innerHTML = `
       <div class="piece-head">
         <div class="piece-kicker">
-          <span class="piece-number">${String(i + 1).padStart(2, "0")}</span>
+          <span class="piece-number">No. ${i + 1}</span>
           <span class="piece-category">${state.labels[item.category] || item.category}</span>
         </div>
         <span class="piece-period">${escapeHtml(item.period || "")}</span>
       </div>
-      <figure class="piece-figure">
-        <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy"
-             onerror="this.closest('figure').style.display='none'">
-      </figure>
+      ${figureHtml}
       <h2 class="piece-title">${escapeHtml(item.title)}</h2>
-      <p class="piece-byline">${escapeHtml(item.creator)}, ${escapeHtml(item.year)}</p>
+      ${byline ? `<p class="piece-byline">${escapeHtml(byline)}</p>` : ""}
       <div class="piece-actions">
         <button class="piece-listen" data-piece="${i}">&#9654;&#xFE0E; Listen</button>
-        <a class="piece-wiki" href="${item.wiki}" target="_blank" rel="noopener">Learn more &rarr;</a>
+        ${item.wiki ? `<a class="piece-wiki" href="${item.wiki}" target="_blank" rel="noopener">Learn more &rarr;</a>` : ""}
       </div>
       ${item.excerpt ? `<blockquote class="piece-excerpt">${escapeHtml(item.excerpt)}</blockquote>` : ""}
       <div class="piece-essay">${essayHtml}</div>
@@ -125,14 +136,29 @@ function escapeHtml(s) {
   }[c]));
 }
 
-async function showDay(index) {
+/* Slide the new edition in like a deck: direction-aware same-document
+   view transition, with a plain re-render when unsupported. */
+function transitionRender(direction) {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!document.startViewTransition || reduce) {
+    renderEdition();
+    return;
+  }
+  document.documentElement.dataset.slide = direction;
+  const vt = document.startViewTransition(() => renderEdition());
+  vt.finished.finally(() => { delete document.documentElement.dataset.slide; });
+}
+
+async function showDay(index, direction) {
+  const previous = state.dayIndex;
   state.dayIndex = index;
   state.edition = await loadDay(state.days[index]);
   const url = new URL(location);
   url.searchParams.set("c", state.channel.id);
   url.searchParams.set("date", state.days[index]);
   history.replaceState(null, "", url);
-  renderEdition();
+  if (previous === -1 || direction === undefined) renderEdition();
+  else transitionRender(direction);
 }
 
 /* ---------- audio (Web Speech API) ---------- */
@@ -148,11 +174,13 @@ const audio = {
 function buildQueue() {
   const q = [];
   state.edition.items.forEach((item, i) => {
-    const label = `${item.title} — ${item.creator}`;
+    const label = [item.title, item.creator].filter(Boolean).join(" — ");
+    const intro = [item.title, item.creator && `by ${item.creator}`, item.year]
+      .filter(Boolean).join(", ");
     q.push({
       piece: i,
       label,
-      text: `${state.labels[item.category] || item.category}. ${item.title}, by ${item.creator}, ${item.year}.`,
+      text: `${state.labels[item.category] || item.category}. ${intro}.`,
     });
     if (item.excerpt) q.push({ piece: i, label, text: item.excerpt });
     item.essay.split(/\n\n+/).forEach((p) => q.push({ piece: i, label, text: p }));
@@ -247,16 +275,22 @@ function updateAudioUi() {
 
 /* ---------- init ---------- */
 
+function goPrev() { if (state.dayIndex > 0) showDay(state.dayIndex - 1, "back"); }
+function goNext() { if (state.dayIndex < state.days.length - 1) showDay(state.dayIndex + 1, "forward"); }
+
 async function init() {
-  document.getElementById("prev-day").addEventListener("click", () => {
-    if (state.dayIndex > 0) showDay(state.dayIndex - 1);
-  });
-  document.getElementById("next-day").addEventListener("click", () => {
-    if (state.dayIndex < state.days.length - 1) showDay(state.dayIndex + 1);
-  });
+  document.getElementById("prev-day").addEventListener("click", goPrev);
+  document.getElementById("next-day").addEventListener("click", goNext);
   document.getElementById("listen-all").addEventListener("click", () => playFromPiece(0));
   document.getElementById("audio-toggle").addEventListener("click", togglePause);
   document.getElementById("audio-stop").addEventListener("click", stopAudio);
+
+  // arrow keys page between editions, like a deck
+  document.addEventListener("keydown", (e) => {
+    if (e.target.matches("input, textarea, select") || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === "ArrowLeft") goPrev();
+    if (e.key === "ArrowRight") goNext();
+  });
 
   try {
     await loadChannel();

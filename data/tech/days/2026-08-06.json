@@ -1,0 +1,60 @@
+{
+  "date": "2026-08-06",
+  "items": [
+    {
+      "category": "idea",
+      "id": "hypertext",
+      "title": "Hypertext",
+      "creator": "Ted Nelson",
+      "year": "1965",
+      "period": "Pre-web computing",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Ted_Nelson_cropped.jpg/960px-Ted_Nelson_cropped.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Hypertext",
+      "essay": "In July 1945, with the war ending, Vannevar Bush — the engineer who had directed America's wartime research effort — published an essay in The Atlantic called \"As We May Think.\" It imagined a desk called the memex, which stored a library on microfilm and let its owner tie documents together into \"trails\" of association, the way a mind actually moves from thought to thought. It was unbuildable, and unforgettable. Twenty years later a restless philosopher-turned-programmer named Ted Nelson gave the dream its name: hypertext — writing that branches, where the reader chooses which link to follow next.\n\nNelson spent the following decades on Project Xanadu, his design for hypertext as it ought to be: links that ran in both directions and never broke, documents that quoted each other live, authors paid automatically whenever their words were reused. Wired magazine eventually called Xanadu the longest-running vaporware in the history of the computer industry. But the idea kept escaping its inventor. Douglas Engelbart demonstrated working links to a stunned San Francisco audience in 1968; Apple shipped HyperCard with Macintoshes in 1987; and in 1989 a CERN programmer named Tim Berners-Lee bolted a radically simplified hypertext onto the internet and called it the World Wide Web.\n\nThe simplifications were the point. Web links run one way, break constantly, and pay nobody — everything Nelson deplored — but anyone could make one without asking permission, and the system grew accordingly. Nelson has never conceded; he still describes the Web as a diminished version of what hypertext was meant to be. Meanwhile it became the dominant way humans read. Every blue underlined phrase you have ever clicked is Bush's trail of association, finally built."
+    },
+    {
+      "category": "breakthrough",
+      "id": "integrated-circuit",
+      "title": "The Integrated Circuit",
+      "creator": "Jack Kilby & Robert Noyce",
+      "year": "1958",
+      "period": "Early semiconductor era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Jack_Kilby_%28cropped%29.png",
+      "wiki": "https://en.wikipedia.org/wiki/Integrated_circuit",
+      "essay": "By the late 1950s electronics had hit a wall engineers called the tyranny of numbers. The transistor had replaced the vacuum tube, but a serious computer still meant tens of thousands of separate components, every connection soldered by hand, and every joint a chance to fail. The way out appeared in the summer of 1958 at Texas Instruments in Dallas, partly because Jack Kilby could not go on vacation. When the plant emptied for its July mass holiday, the newly hired engineer had accrued no days off, so he sat in the near-empty lab and worked through an idea: if resistors and capacitors could be made from the same semiconductor material as transistors, an entire circuit could be formed in a single piece.\n\nOn September 12, 1958, Kilby showed Texas Instruments executives a sliver of germanium glued to a glass slide, fine gold wires arcing over it. He applied power, and an oscilloscope traced a clean sine wave: one solid piece of material, behaving as a whole circuit. About six months later Robert Noyce at Fairchild Semiconductor independently designed a more practical version — on silicon, flat, with connections printed as metal film instead of hand-attached wires — the form every chip has taken since. Their companies fought over patents for years, then cross-licensed, and history split the credit.\n\nEarly chips were far too expensive for civilians, so the first big customers were the Apollo guidance computer and the Minuteman missile, programs that would pay almost anything for small and light. Volume collapsed the price, and the modern world followed. Kilby won the Nobel Prize in Physics in 2000; Noyce had died in 1990, and Kilby said plainly that a living Noyce would have shared it."
+    },
+    {
+      "category": "company",
+      "id": "xerox-parc",
+      "title": "Xerox PARC",
+      "creator": "Xerox Corporation",
+      "year": "1970",
+      "period": "Personal computing research",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Xerox_PARC_in_1977.jpg/960px-Xerox_PARC_in_1977.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/PARC_(company)",
+      "essay": "In 1970 Xerox was rich from copiers and anxious about a future of paperless offices, so it opened a research center in the hills above Palo Alto and gave its scientists an unusual degree of freedom. Bob Taylor, who had funded the ARPANET from the Pentagon, ran the computer lab like a graduate seminar — arguments were held in beanbag chairs — and hired so well that a remarkable share of the era's best computer scientists ended up in one building. The lab's spirit was summed up by Alan Kay, one of its stars: the best way to predict the future is to invent it.\n\nThey then invented it, mostly within a single decade. The Alto, finished in 1973, was the first computer built around a bitmapped screen, windows, and a mouse — a machine you operated by pointing at pictures. Bravo gave it word processing where the screen showed exactly what would print. Ethernet networked the Altos together; the laser printer put their pages on paper; Kay's Smalltalk pushed object-oriented programming into the mainstream of language design.\n\nXerox turned almost none of this into products — a failure so famous it became the subject of a book, Fumbling the Future — with one huge exception: the laser printer alone repaid PARC's costs many times over. The more consequential visitor arrived in December 1979, when Xerox's venture arm let Steve Jobs tour the lab as part of an investment deal. Jobs watched a Smalltalk demonstration, later saying he had seen the future of computing that day. The Lisa and the Macintosh followed, and with them every screen you now touch, click, and drag."
+    },
+    {
+      "category": "paper",
+      "id": "shannon-1948",
+      "title": "A Mathematical Theory of Communication",
+      "creator": "Claude Shannon",
+      "year": "1948",
+      "period": "Information theory",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg/960px-C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication",
+      "essay": "It ran in two installments of the Bell System Technical Journal, July and October 1948, under a deliberately dry title: \"A Mathematical Theory of Communication.\" In it Claude Shannon, thirty-two years old, made a move that was almost philosophical: he separated information from meaning. Whatever a message says — poetry, stock prices, static — its information content can be measured by how much uncertainty it removes, and the natural unit of that measure is the binary digit, or \"bit,\" a coinage suggested by his Bell Labs colleague John Tukey. Shannon's paper put the word in print for the first time.\n\nFrom that one idea the rest unfolds. Shannon defined the entropy of a message source — how unpredictable it is, and therefore how compressible — borrowing the term, the story goes, after John von Neumann advised that since nobody really understands entropy, he would always win the argument. Then came the astonishing part: every noisy channel has a hard capacity, and below that limit, errors can be made as rare as you like using clever coding. You do not need a stronger signal to beat noise. You need better mathematics.\n\nThe theorem proved good codes existed without saying how to build them, and engineers spent half a century closing the gap; the codes inside your phone now operate close to Shannon's limit. Every JPEG, every deep-space photograph, every streamed song lives inside the boundaries he drew. Shannon himself stayed playful — he rode a unicycle through Bell Labs corridors and built juggling machines — while colleagues came to describe his paper as something like a founding legal document for the information age."
+    },
+    {
+      "category": "tool",
+      "id": "git",
+      "title": "Git",
+      "creator": "Linus Torvalds",
+      "year": "2005",
+      "period": "Open-source era",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg/960px-LinuxCon_Europe_Linus_Torvalds_03_%28cropped%29.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Git",
+      "essay": "In April 2005 the Linux kernel abruptly lost its version-control system. BitKeeper, the proprietary tool the kernel's developers had been using free of charge, withdrew that license after a kernel contributor reverse-engineered its protocol. Linus Torvalds surveyed the free alternatives, judged them hopelessly slow for a project merging patches by the hundreds, and paused kernel work to write his own. The first usable version of Git took him roughly ten days; it was managing its own source code almost immediately, and by June the kernel's next release shipped from it.\n\nThe design inverted the industry's assumptions. Instead of one central server holding the true history, every developer's clone is a complete repository, so work continues on an airplane and no single machine is sacred. Every commit is named by a cryptographic hash of its contents, which makes history tamper-evident: change one byte of the past and every name after it changes too. Branches became so cheap that experimenting stopped feeling dangerous. As for the name, British slang for an unpleasant person, Torvalds offered his own explanation: \"I'm an egotistical bastard, and I name all my projects after myself. First Linux, now git.\"\n\nHe handed day-to-day maintenance to Junio Hamano within months and went back to the kernel. The tool spread anyway, slowly and then completely. GitHub, founded in 2008, wrapped Git in a social layer of pull requests and profiles; Microsoft paid 7.5 billion dollars for GitHub a decade later. Today Git coordinates nearly all serious software development, a piece of infrastructure written in less time than most teams spend naming a product."
+    }
+  ]
+}
