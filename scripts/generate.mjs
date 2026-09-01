@@ -30,7 +30,7 @@ if (existsSync(envPath)) {
 }
 
 const API_KEY = process.env.GEMINI_API_KEY;
-const MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+const MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 
 const channelId = process.argv[2] || "classical";
 const date = process.argv[3] || new Date().toISOString().slice(0, 10);
@@ -94,7 +94,9 @@ Return only the essay text.`;
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.8, maxOutputTokens: 2048 },
+        // Newer Gemini models spend "thinking" tokens inside maxOutputTokens; 2048 left
+        // ~80 tokens for the essay and truncated it (finishReason MAX_TOKENS).
+        generationConfig: { temperature: 0.8, maxOutputTokens: 8192 },
       }),
     }
   );
@@ -111,7 +113,7 @@ Return only the essay text.`;
   return essay;
 }
 
-async function withRetry(fn, tries = 3) {
+async function withRetry(fn, tries = 5) {
   let lastErr;
   for (let i = 0; i < tries; i++) {
     try {
