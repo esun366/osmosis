@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-14",
+  "items": [
+    {
+      "category": "art",
+      "id": "orange-red-yellow",
+      "title": "Orange, Red, Yellow",
+      "creator": "Mark Rothko",
+      "year": "1961",
+      "period": "Abstract Expressionism",
+      "image": "https://upload.wikimedia.org/wikipedia/en/9/97/Orange%2C_Red%2C_Yellow.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Orange,_Red,_Yellow",
+      "essay": "Mark Rothko painted Orange, Red, Yellow in 1961 as an oil painting on a canvas measuring nearly seven by nine feet. The work consists of rectangular blocks of color stacked vertically against a darker red background. At the top sits a thin horizontal band of orange, followed by a large, dominant rectangle of bright red in the middle, and a slightly darker orange-red block at the bottom. The edges of these rectangles are soft and blurred rather than sharp, making the colors appear to float or bleed into one another and into the surrounding field. Rothko applied the paint in multiple thin, translucent layers, washing the pigment over the canvas so that the surface shows subtle variations in texture and density rather than flat, uniform color.\n\nRothko wanted to strip away traditional subject matter, such as figures, landscapes, or narratives, to focus entirely on human emotion. Working within the Abstract Expressionism movement in New York, he believed that pure color and simple geometric shapes could communicate basic human experiences like tragedy, ecstasy, and doom. To achieve this, he painted on a massive scale so that the canvas would fill a viewer's entire field of vision. By using soft-edged rectangles that seem to pulse or breathe, Rothko forced viewers to confront the colors directly, without the distraction of a story. He deliberately dimmed the lighting in his exhibitions to encourage people to stand close to the canvas and experience the work as an intimate, physical encounter.\n\nKnowing this work changes how you look at abstract art by shifting the focus from what a painting depicts to how it makes you feel physically. When you encounter a Rothko painting, look past the simplicity of the blocks and notice how the blurred edges and layered washes create a sense of depth and movement. This approach reminds us that art does not need to tell a story to be powerful. Taking five minutes to look at Orange, Red, Yellow teaches you to slow down and pay attention to the subtle ways color and scale can affect your mood, offering a quiet space for reflection in a busy world."
+    },
+    {
+      "category": "music",
+      "id": "thriller",
+      "title": "Thriller",
+      "creator": "Michael Jackson",
+      "year": "1982",
+      "period": "Pop",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png",
+      "wiki": "https://en.wikipedia.org/wiki/Thriller_(album)",
+      "essay": "Michael Jackson’s 1982 album Thriller is a nine-track collection of pop, R&B, and rock music driven by precise drum machine patterns, layered vocal harmonies, and sharp synthesizer riffs. Listening to it reveals a meticulous assembly of sounds where every element has a specific job, from the rhythmic guitar chunk in The Girl Is Mine to the aggressive synth bassline in Billie Jean. The vocals are often doubled or tripled to create a wide, full sound, while the rhythm section maintains a steady, danceable pulse underneath complex arrangements.\n\nJackson wanted to break down the strict racial barriers of American radio programming and music television by making a record that appealed to every possible demographic. To achieve this, he combined the grit of street funk with polished pop melodies and recruited musicians from different genres, including rock guitarist Eddie Van Halen for the track Beat It. Producer Quincy Jones shaped these sessions by ruthlessly editing out unnecessary notes and demanding that every song function as a potential single, resulting in an album where seven of the nine tracks were released to radio stations.\n\nKnowing this album gives you a clear baseline for how modern commercial music is constructed and marketed. The next time you hear a contemporary pop record that features a sudden genre crossover, a cinematic music video used as a promotional tool, or a rhythm track designed to dominate both clubs and living rooms, you are hearing the structural blueprint of Thriller. Spending five minutes with it reminds you how technical precision and broad cultural ambition can completely change an entire industry."
+    },
+    {
+      "category": "film",
+      "id": "parasite",
+      "title": "Parasite",
+      "creator": "Bong Joon-ho",
+      "year": "2019",
+      "period": "Korean New Wave",
+      "image": "https://upload.wikimedia.org/wikipedia/en/5/53/Parasite_%282019_film%29.png",
+      "wiki": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+      "essay": "Bong Joon-ho’s 2019 film Parasite follows the Kim family, who live in a cramped subterranean apartment in Seoul and fold pizza boxes for money. Through an improvised forged diploma, the college-aged son secures a tutoring job for a wealthy teenager in the Park family, a vastly affluent household living in a sprawling, modernist mansion designed by a famous architect. One by one, the Kim family members infiltrate the Park home by pretending to have no relation to one another, eventually displacing the wealthy family's existing driver and housekeeper. The film shifts tones abruptly from a clever comedy of deception into a violent thriller when the Kims discover a dark secret hidden in the basement, exposing a desperate struggle for survival not between the rich and the poor, but among the destitute fighting for scraps.\n\nBong wanted to make a movie about economic inequality that avoided simplistic heroes and villains. To achieve this, he used the physical architecture of the two homes to show class disparity visually. The Kims live below street level, where toilets overflow with sewage during heavy rain, while the Parks live high on a hill, enjoying sunlight through massive glass walls. The camera movement reinforces this division, tracking downward as the Kims flee the wealthy neighborhood back to their flooded basement. Bong also grounded the narrative in absurd, tragic details, such as the distinct smell of poverty that the rich patriarch notices and dislikes, which serves as the final catalyst for the explosive violence at a children's birthday party.\n\nKnowing Parasite gives you a sharp framework for recognizing how contemporary storytelling addresses modern economic anxiety. The next time you watch a film or television show about class conflict, notice whether it relies on cartoonish villains or if it implicates everyone in a system of scarcity, as Bong does by showing how the poor characters are forced to fight each other rather than the wealthy. It is worth your five minutes because it trains you to look at everyday spaces—stairs, basements, and neighborhoods—not just as physical locations, but as maps of social power that shape how people treat one another."
+    },
+    {
+      "category": "game",
+      "id": "space-invaders",
+      "title": "Space Invaders",
+      "creator": "Tomohiro Nishikado (Taito)",
+      "year": "1978",
+      "period": "Arcade golden age",
+      "image": "https://upload.wikimedia.org/wikipedia/en/0/0f/Space_Invaders_flyer%2C_1978.jpg",
+      "wiki": "https://en.wikipedia.org/wiki/Space_Invaders",
+      "essay": "Space Invaders is a 1978 arcade cabinet game where a lone laser cannon moves horizontally across the bottom of the screen to defend Earth from rows of descending alien creatures. The player fires upward at an advancing grid of five rows of blocky, multi-pixel monsters that march side to side and drop one level whenever they hit the screen edge. As the aliens are eliminated, the survivors speed up, playing a relentless, descending four-note bassline that accelerates with them. Protective bunkers stand between the player and the invaders, but enemy fire and player bullets slowly disintegrate these shields pixel by pixel. If any invader reaches the bottom of the screen, the game ends immediately.\n\nGame designer Tomohiro Nishikado built Space Invaders for Taito to solve a hardware limitation and capture a growing market. Because early microprocessors lacked the power to handle smooth, fast-moving graphics, Nishikado had to design the enemies as simple, repeating sprites that moved in a rigid grid to reduce the computer's processing load. Inspired by popular media like Star Wars and The War of the Worlds, he populated the game with alien squid and crab shapes. He also introduced a scoring system that rewarded players for targeting specific high-value flying saucers that occasionally crossed the top of the display, turning a simple survival test into a game of strategy and high-score competition.\n\nKnowing Space Invaders gives you a clear lens on the origins of interactive media pacing and tension. The accelerating rhythm of the background music is an early example of using sound to directly manipulate human anxiety and focus during play. Today, you can recognize its legacy in almost every wave-based survival mechanic and endless point-scoring loop across modern gaming. Spending five minutes on its history reveals how strict technical constraints forced designers to create elegant core loops that rely on pure pacing rather than complex rules to captivate an audience."
+    },
+    {
+      "category": "internet",
+      "id": "nyan-cat",
+      "title": "Nyan Cat",
+      "creator": "Chris Torres",
+      "year": "2011",
+      "period": "Viral video era",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/ed/Nyan_cat_250px_frame.PNG",
+      "wiki": "https://en.wikipedia.org/wiki/Nyan_Cat",
+      "essay": "Nyan Cat is a looping digital animation of a pixelated grey cat with a pink Pop-Tart for a body, flying through deep space and leaving a trail of a rainbow. Created in April 2011 by illustrator Chris Torres, the cat flies from left to right with a cheerful, slightly vacant facial expression, accompanied by a trailing wake of stars. The animation is paired with a continuous, high-pitched Japanese pop song that loops every three and a half minutes, combining a synthesized vocal track with the word nyan—the Japanese equivalent of meow—and electronic chiptune sound effects reminiscent of early video game music.\n\nTorres built the animation after running a charity drawing livestream where viewers asked him to draw both a Pop-Tart and a cat. He combined the two ideas into a single GIF, a common format for short, looping images on the internet, and added the rainbow trail shortly after. To give the work its audio identity, Torres used a remix of a vocaloid song created by a Japanese musician, which he overlaid onto the visual loop. The combination of simple, nostalgic pixel art, an instantly catchy and repetitive audio track, and the endless loop format was specifically designed to capture attention and encourage viewers to share the file across social media platforms.\n\nKnowing Nyan Cat gives you a clear baseline for understanding how digital culture creates and spreads viral media. The next time you encounter an endlessly repeating GIF or a viral meme built on absurd imagery and earworm audio, you are seeing the direct descendants of Torres’s work. The artifact remains worth your attention because it marks a turning point when internet humor shifted toward surreal, hypnotic multimedia content that anyone could remix, replicate, and share globally in seconds."
+    }
+  ]
+}
